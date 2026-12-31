@@ -91,3 +91,16 @@
 
 - 点开订阅：`webcals://muse-noonpage.github.io/chinese-traditional-calendar/linggui.ics`
 - 手动粘贴：`https://muse-noonpage.github.io/chinese-traditional-calendar/linggui.ics`
+
+## 更多独立日历
+
+| 日历 | 内容 | 条数 | 订阅链接 |
+|---|---|---|---|
+| 天文·月相星象 | 月相、日食月食、流星雨极大期（2027–2030） | 250 | `webcals://muse-noonpage.github.io/chinese-traditional-calendar/astronomy.ics` |
+| 黄历·宜忌 | 每日建除、黄黑道、宜忌、冲煞、纳音、二十八宿（2027–2036） | 3653 | `webcals://muse-noonpage.github.io/chinese-traditional-calendar/huangli.ics` |
+| 佛历·节日斋日 | 佛教节日纪念日与六斋日（2027–2046） | 4313 | `webcals://muse-noonpage.github.io/chinese-traditional-calendar/buddhist.ics` |
+| 道历·节日斋日 | 道教三元五腊、八节、诸神圣诞与六斋日（2027–2046） | 3592 | `webcals://muse-noonpage.github.io/chinese-traditional-calendar/taoist.ics` |
+| 经络·时辰养生 | 子午流注纳子法十二时辰经络当令，每日重复 | 12（每日重复） | `webcals://muse-noonpage.github.io/chinese-traditional-calendar/meridian.ics` |
+| 星座·行星逆行 | 水金火木土逆行起止与所在星座（2027–2030） | 24 | `webcals://muse-noonpage.github.io/chinese-traditional-calendar/retrograde.ics` |
+
+手动粘贴订阅时把 `webcals://` 换成 `https://`。黄历、佛道、经络、星座类为传统文化推算，供参考，不替代就医与专业意见。
