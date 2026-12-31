@@ -120,7 +120,7 @@ def patch_file(path, year, days):
     return True
 
 def target_files(year):
-    files = [ROOT / 'calendar-current.ics']
+    files = [ROOT / 'calendar-current.ics', ROOT / 'festival' / 'current.ics']
     seg_start = 1970 + (year - 1970) // 50 * 50
     files.append(ROOT / f'calendar-{seg_start}-{seg_start + 49 if seg_start < 2220 else 2270}.ics')
     if 2027 <= year <= 2046:
