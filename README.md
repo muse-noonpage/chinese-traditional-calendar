@@ -2,6 +2,13 @@
 
 中国特色综合节日日历，2027–2046 年，每个节日都带介绍（来历、习俗、寓意，尾牙、填仓节等民俗节日也有说明）。全天日程、无提醒。订阅后自动同步更新，不想要了取消订阅即可一键清除。
 
+## 长期链接（推荐，不带年份）
+
+- webcals://muse-noonpage.github.io/chinese-traditional-calendar/calendar-current.ics
+- 手动订阅粘贴 https 版：https://muse-noonpage.github.io/chinese-traditional-calendar/calendar-current.ics
+
+当前覆盖 2020–2069 年综合版（8418 条）。以后会滚动切换到下一段，**链接不变，订阅不用改**，分享时发这个链接最省事。
+
 ## 两个版本
 
 ### 综合版（推荐，要全的选这个）
