@@ -1,0 +1,33 @@
+name: 自动更新法定放假与调休
+
+# 国务院一般在12月中旬公布下一年节假日安排, 每年10/11/12月15日各检查一次.
+# 数据未公布时程序静默退出; 公布后自动写入日历并提交, 订阅链接随之更新.
+on:
+  schedule:
+    - cron: '0 2 15 10,11,12 *'  # UTC 02:00 = 北京时间 10:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 拉取并校验下一年放假调休数据
+        run: python3 scripts/update_holidays.py
+      - name: 有变化才提交
+        run: |
+          if git diff --quiet; then
+            echo "无变化, 跳过提交"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "自动更新下一年法定放假与调休"
+          git push
