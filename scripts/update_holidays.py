@@ -4,7 +4,7 @@
 数据源: NateScarlet/holiday-cn 结构化 JSON, papers 字段指向国务院 gov.cn 原文.
 未公布年份返回 404 -> 静默退出. 已含该年份休/班的 ICS 文件跳过 (幂等).
 连续假期合并为一条跨天横条「春节假期（休）」, 单日假期并入节日标题,
-调休上班标「春节调休（班）」.
+调休上班标「班（春节调休）」.
 """
 import argparse, hashlib, json, pathlib, re, sys, urllib.request, urllib.error
 from datetime import date, timedelta, datetime, timezone
@@ -67,12 +67,12 @@ def existing_off_work(text, year):
     """Expand existing 休/班 events (incl. multi-day bars) to covered dates."""
     t = re.sub(r'\r?\n[ \t]', '', text)
     got = set()
-    for m in re.finditer(r'DTSTART;VALUE=DATE:(\d{8})\r?\nDTEND;VALUE=DATE:(\d{8})\r?\nSUMMARY:[^\n]*（(休|班)）', t):
+    for m in re.finditer(r'DTSTART;VALUE=DATE:(\d{8})\r?\nDTEND;VALUE=DATE:(\d{8})\r?\nSUMMARY:(?:[^\n]*（(休)）|班（[^\n]*）)', t):
         d = date(int(m.group(1)[:4]), int(m.group(1)[4:6]), int(m.group(1)[6:]))
         end = date(int(m.group(2)[:4]), int(m.group(2)[4:6]), int(m.group(2)[6:]))
         while d < end:
             if d.year == year:
-                got.add((d.isoformat(), m.group(3)))
+                got.add((d.isoformat(), m.group(3) or '班'))
             d += timedelta(days=1)
     return got
 
@@ -112,7 +112,7 @@ def patch_file(path, year, days):
     for d in days:
         if not d['isOffDay']:
             dt = date.fromisoformat(d['date']); base = BASE[d['name']]
-            new_events.append(make_event(dt, dt + timedelta(days=1), f'{base}调休（班）',
+            new_events.append(make_event(dt, dt + timedelta(days=1), f'班（{base}调休）',
                                          f'法定调休上班：{base}；以国务院公布为准'))
     assert text.rstrip().endswith('END:VCALENDAR')
     text = text.rstrip()[:-len('END:VCALENDAR')] + ''.join(new_events) + 'END:VCALENDAR\r\n'
