@@ -2,6 +2,24 @@
 
 中国特色综合节日日历，2027–2046 年，每个节日都带介绍（来历、习俗、寓意，尾牙、填仓节等民俗节日也有说明）。全天日程、无提醒。订阅后自动同步更新，不想要了取消订阅即可一键清除。
 
+## 目录结构（300年）
+
+每种日历一个目录，覆盖 1877–2177 年（过去150年+未来150年）。每个目录里 `current.ics` 是对外订阅地址（不带日期，覆盖当前时段、以后自动滚动切换，链接不变），其余 `年份-年份.ics` 是分段文件，按需订阅一段即可，不要全订。根目录旧链接继续保留可用。
+
+| 日历 | 对外订阅地址（点开订阅） | current 覆盖 | 分段 |
+|---|---|---|---|
+| 中国传统节日·习俗 | `webcals://muse-noonpage.github.io/chinese-traditional-calendar/festival/current.ics` | 2020–2069 | 每50年 |
+| 针灸·子午流注 | `webcals://muse-noonpage.github.io/chinese-traditional-calendar/acupuncture/current.ics` | 2027–2036 | 每20年 |
+| 灵龟八法 | `webcals://muse-noonpage.github.io/chinese-traditional-calendar/linggui/current.ics` | 2027–2031 | 每5年 |
+| 天文·月相星象 | `webcals://muse-noonpage.github.io/chinese-traditional-calendar/astronomy/current.ics` | 2027–2036 | 每50年 |
+| 黄历·宜忌 | `webcals://muse-noonpage.github.io/chinese-traditional-calendar/huangli/current.ics` | 2027–2036 | 每20年 |
+| 佛历·节日斋日 | `webcals://muse-noonpage.github.io/chinese-traditional-calendar/buddhist/current.ics` | 2027–2036 | 每50年 |
+| 道历·节日斋日 | `webcals://muse-noonpage.github.io/chinese-traditional-calendar/taoist/current.ics` | 2027–2036 | 每50年 |
+| 经络·时辰养生 | `webcals://muse-noonpage.github.io/chinese-traditional-calendar/meridian/current.ics` | 每日重复至2177 | — |
+| 星座·行星逆行 | `webcals://muse-noonpage.github.io/chinese-traditional-calendar/retrograde/current.ics` | 2027–2036 | 每50年 |
+
+手动粘贴订阅时把 `webcals://` 换成 `https://`。分段文件由仓库内自动任务生成（scripts/gen300），current 到期前滚动切换到下一时段。
+
 ## 长期链接（推荐，不带年份）
 
 - webcals://muse-noonpage.github.io/chinese-traditional-calendar/calendar-current.ics
