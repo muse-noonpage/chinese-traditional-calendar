@@ -6,8 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:星座·行星逆行（1877-1926）
 X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:水星、金星、火星、木星、土星逆行起止与所
- 在星座。1877-1926。天文视运动计算，占星说法供文化参
- 考。
+ 在星座，1877-1926。占星说法供文化参考。
 REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT
@@ -18,9 +17,8 @@ DTEND;VALUE=DATE:18770207
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1877-01-18起（水瓶座）至1877-02-07恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -31,9 +29,8 @@ DTEND;VALUE=DATE:18770820
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1877-04-20起（摩羯座）至1877-08-20恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -44,9 +41,8 @@ DTEND;VALUE=DATE:18770608
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1877-05-15起（双子座）至1877-06-08恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -57,9 +53,8 @@ DTEND;VALUE=DATE:18771116
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1877-07-01起（双鱼座）至1877-11-16恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -70,9 +65,8 @@ DTEND;VALUE=DATE:18771005
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1877-08-06起（双鱼座）至1877-10-05恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -83,9 +77,8 @@ DTEND;VALUE=DATE:18771005
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1877-09-14起（天秤座）至1877-10-05恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -96,9 +89,8 @@ DTEND;VALUE=DATE:18780122
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1878-01-01起（摩羯座）至1878-01-22恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -109,9 +101,8 @@ DTEND;VALUE=DATE:18780313
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1878-01-31起（双鱼座）至1878-03-13恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -122,9 +113,8 @@ DTEND;VALUE=DATE:18780519
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1878-04-25起（金牛座）至1878-05-19恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -135,9 +125,8 @@ DTEND;VALUE=DATE:18780923
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1878-05-25起（水瓶座）至1878-09-23恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -148,9 +137,8 @@ DTEND;VALUE=DATE:18781129
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1878-07-14起（白羊座）至1878-11-29恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -161,9 +149,8 @@ DTEND;VALUE=DATE:18780919
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1878-08-27起（处女座）至1878-09-19恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -174,9 +161,8 @@ DTEND;VALUE=DATE:18790105
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1878-12-16起（摩羯座）至1879-01-05恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -187,9 +173,8 @@ DTEND;VALUE=DATE:18790430
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1879-04-07起（金牛座）至1879-04-30恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -200,9 +185,8 @@ DTEND;VALUE=DATE:18791029
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1879-07-02起（双鱼座）至1879-10-29恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -213,9 +197,8 @@ DTEND;VALUE=DATE:18791212
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1879-07-28起（白羊座）至1879-12-12恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -226,9 +209,8 @@ DTEND;VALUE=DATE:18790902
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1879-08-10起（处女座）至1879-09-02恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -239,9 +221,8 @@ DTEND;VALUE=DATE:18791015
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1879-09-02起（天秤座）至1879-10-15恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -252,9 +233,8 @@ DTEND;VALUE=DATE:18791216
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1879-10-06起（双子座）至1879-12-16恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -265,9 +245,8 @@ DTEND;VALUE=DATE:18791220
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1879-11-30起（射手座）至1879-12-20恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -278,9 +257,8 @@ DTEND;VALUE=DATE:18800411
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1880-03-19起（白羊座）至1880-04-11恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -291,9 +269,8 @@ DTEND;VALUE=DATE:18800815
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1880-07-22起（狮子座）至1880-08-15恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -304,9 +281,8 @@ DTEND;VALUE=DATE:18801204
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1880-08-08起（白羊座）至1880-12-04恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -317,9 +293,8 @@ DTEND;VALUE=DATE:18801224
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1880-08-10起（金牛座）至1880-12-24恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -330,9 +305,8 @@ DTEND;VALUE=DATE:18801203
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1880-11-13起（射手座）至1880-12-03恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -343,9 +317,8 @@ DTEND;VALUE=DATE:18810324
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1881-03-02起（双鱼座）至1881-03-24恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -356,9 +329,8 @@ DTEND;VALUE=DATE:18810524
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1881-04-12起（金牛座）至1881-05-24恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -369,9 +341,8 @@ DTEND;VALUE=DATE:18810728
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1881-07-04起（狮子座）至1881-07-28恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -382,9 +353,8 @@ DTEND;VALUE=DATE:18820106
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1881-08-24起（金牛座）至1882-01-06恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -395,9 +365,8 @@ DTEND;VALUE=DATE:18820110
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1881-09-14起（金牛座）至1882-01-10恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -408,9 +377,8 @@ DTEND;VALUE=DATE:18811117
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1881-10-27起（天蝎座）至1881-11-17恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -421,9 +389,8 @@ DTEND;VALUE=DATE:18820202
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1881-11-17起（巨蟹座）至1882-02-02恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -434,9 +401,8 @@ DTEND;VALUE=DATE:18820307
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1882-02-13起（双鱼座）至1882-03-07恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -447,9 +413,8 @@ DTEND;VALUE=DATE:18820709
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1882-06-15起（巨蟹座）至1882-07-09恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -460,9 +425,8 @@ DTEND;VALUE=DATE:18830120
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1882-09-07起（金牛座）至1883-01-20恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -473,9 +437,8 @@ DTEND;VALUE=DATE:18821101
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1882-10-11起（天蝎座）至1882-11-01恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -486,9 +449,8 @@ DTEND;VALUE=DATE:18830215
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1882-10-19起（巨蟹座）至1883-02-15恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -499,9 +461,8 @@ DTEND;VALUE=DATE:18821227
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1882-11-16起（射手座）至1882-12-27恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -512,9 +473,8 @@ DTEND;VALUE=DATE:18830218
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1883-01-28起（水瓶座）至1883-02-18恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -525,9 +485,8 @@ DTEND;VALUE=DATE:18830620
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1883-05-27起（双子座）至1883-06-20恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -538,9 +497,8 @@ DTEND;VALUE=DATE:18840203
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1883-09-22起（双子座）至1884-02-03恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -551,9 +509,8 @@ DTEND;VALUE=DATE:18831016
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1883-09-24起（天秤座）至1883-10-16恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -564,9 +521,8 @@ DTEND;VALUE=DATE:18840320
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1883-11-21起（狮子座）至1884-03-20恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -577,9 +533,8 @@ DTEND;VALUE=DATE:18840312
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1883-12-23起（狮子座）至1884-03-12恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -590,9 +545,8 @@ DTEND;VALUE=DATE:18840201
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1884-01-11起（水瓶座）至1884-02-01恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -603,9 +557,8 @@ DTEND;VALUE=DATE:18840530
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1884-05-06起（双子座）至1884-05-30恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -616,9 +569,8 @@ DTEND;VALUE=DATE:18840802
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1884-06-20起（巨蟹座）至1884-08-02恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -629,9 +581,8 @@ DTEND;VALUE=DATE:18840928
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1884-09-06起（天秤座）至1884-09-28恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -642,9 +593,8 @@ DTEND;VALUE=DATE:18850216
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1884-10-06起（双子座）至1885-02-16恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -655,9 +605,8 @@ DTEND;VALUE=DATE:18850421
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1884-12-21起（处女座）至1885-04-21恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -668,9 +617,8 @@ DTEND;VALUE=DATE:18850114
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1884-12-25起（摩羯座）至1885-01-14恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -681,9 +629,8 @@ DTEND;VALUE=DATE:18850511
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1885-04-17起（金牛座）至1885-05-11恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -694,9 +641,8 @@ DTEND;VALUE=DATE:18850912
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1885-08-20起（处女座）至1885-09-12恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -707,9 +653,8 @@ DTEND;VALUE=DATE:18860303
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1885-10-20起（巨蟹座）至1886-03-03恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -720,9 +665,8 @@ DTEND;VALUE=DATE:18851229
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1885-12-09起（摩羯座）至1885-12-29恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -733,9 +677,8 @@ DTEND;VALUE=DATE:18860523
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1886-01-20起（天秤座）至1886-05-23恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -746,9 +689,8 @@ DTEND;VALUE=DATE:18860416
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1886-01-25起（处女座）至1886-04-16恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -759,9 +701,8 @@ DTEND;VALUE=DATE:18860311
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1886-01-28起（双鱼座）至1886-03-11恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -772,9 +713,8 @@ DTEND;VALUE=DATE:18860422
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1886-03-30起（白羊座）至1886-04-22恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -785,9 +725,8 @@ DTEND;VALUE=DATE:18860826
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1886-08-02起（处女座）至1886-08-26恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -798,9 +737,8 @@ DTEND;VALUE=DATE:18870317
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1886-11-03起（巨蟹座）至1887-03-17恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -811,9 +749,8 @@ DTEND;VALUE=DATE:18861213
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1886-11-23起（射手座）至1886-12-13恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -824,9 +761,8 @@ DTEND;VALUE=DATE:18870623
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1887-02-19起（天蝎座）至1887-06-23恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -837,9 +773,8 @@ DTEND;VALUE=DATE:18870404
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1887-03-12起（白羊座）至1887-04-04恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -850,9 +785,8 @@ DTEND;VALUE=DATE:18870808
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1887-07-15起（狮子座）至1887-08-08恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -863,9 +797,8 @@ DTEND;VALUE=DATE:18871012
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1887-08-31起（天秤座）至1887-10-12恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -876,9 +809,8 @@ DTEND;VALUE=DATE:18871127
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1887-11-07起（射手座）至1887-11-27恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -889,9 +821,8 @@ DTEND;VALUE=DATE:18880331
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1887-11-17起（狮子座）至1888-03-31恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -902,9 +833,8 @@ DTEND;VALUE=DATE:18880317
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1888-02-23起（双鱼座）至1888-03-17恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -915,9 +845,8 @@ DTEND;VALUE=DATE:18880522
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1888-03-04起（天蝎座）至1888-05-22恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -928,9 +857,8 @@ DTEND;VALUE=DATE:18880723
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1888-03-22起（射手座）至1888-07-23恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -941,9 +869,8 @@ DTEND;VALUE=DATE:18880720
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1888-06-25起（巨蟹座）至1888-07-20恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -954,9 +881,8 @@ DTEND;VALUE=DATE:18881110
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1888-10-20起（天蝎座）至1888-11-10恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -967,9 +893,8 @@ DTEND;VALUE=DATE:18890414
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1888-11-30起（狮子座）至1889-04-14恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -980,9 +905,8 @@ DTEND;VALUE=DATE:18890227
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1889-02-06起（双鱼座）至1889-02-27恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -993,9 +917,8 @@ DTEND;VALUE=DATE:18890522
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1889-04-09起（金牛座）至1889-05-22恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1006,9 +929,8 @@ DTEND;VALUE=DATE:18890825
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1889-04-24起（摩羯座）至1889-08-25恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1019,9 +941,8 @@ DTEND;VALUE=DATE:18890630
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1889-06-06起（巨蟹座）至1889-06-30恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1032,9 +953,8 @@ DTEND;VALUE=DATE:18891024
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1889-10-03起（天蝎座）至1889-10-24恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1045,9 +965,8 @@ DTEND;VALUE=DATE:18900428
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1889-12-14起（处女座）至1890-04-28恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1058,9 +977,8 @@ DTEND;VALUE=DATE:18900210
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1890-01-20起（水瓶座）至1890-02-10恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1071,9 +989,8 @@ DTEND;VALUE=DATE:18900704
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1890-04-23起（射手座）至1890-07-04恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1084,9 +1001,8 @@ DTEND;VALUE=DATE:18900611
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1890-05-18起（双子座）至1890-06-11恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1097,9 +1013,8 @@ DTEND;VALUE=DATE:18900928
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1890-05-30起（水瓶座）至1890-09-28恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1110,9 +1025,8 @@ DTEND;VALUE=DATE:18901008
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1890-09-16起（天秤座）至1890-10-08恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1123,9 +1037,8 @@ DTEND;VALUE=DATE:18901224
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1890-11-13起（射手座）至1890-12-24恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1136,9 +1049,8 @@ DTEND;VALUE=DATE:18910512
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1890-12-27起（处女座）至1891-05-12恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1149,9 +1061,8 @@ DTEND;VALUE=DATE:18910125
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1891-01-04起（水瓶座）至1891-01-25恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1162,9 +1073,8 @@ DTEND;VALUE=DATE:18910522
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1891-04-29起（金牛座）至1891-05-22恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1175,9 +1085,8 @@ DTEND;VALUE=DATE:18911103
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1891-07-07起（双鱼座）至1891-11-03恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1188,9 +1097,8 @@ DTEND;VALUE=DATE:18910922
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1891-08-30起（天秤座）至1891-09-22恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1201,9 +1109,8 @@ DTEND;VALUE=DATE:18920108
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1891-12-19起（摩羯座）至1892-01-08恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1214,9 +1121,8 @@ DTEND;VALUE=DATE:18920525
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1892-01-09起（天秤座）至1892-05-25恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1227,9 +1133,8 @@ DTEND;VALUE=DATE:18920503
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1892-04-09起（金牛座）至1892-05-03恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1240,9 +1145,8 @@ DTEND;VALUE=DATE:18920731
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1892-06-18起（巨蟹座）至1892-07-31恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1253,9 +1157,8 @@ DTEND;VALUE=DATE:18920903
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1892-07-05起（水瓶座）至1892-09-03恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1266,9 +1169,8 @@ DTEND;VALUE=DATE:18920904
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1892-08-12起（处女座）至1892-09-04恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1279,9 +1181,8 @@ DTEND;VALUE=DATE:18921209
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1892-08-13起（白羊座）至1892-12-09恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1292,9 +1193,8 @@ DTEND;VALUE=DATE:18921222
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1892-12-02起（摩羯座）至1892-12-22恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1305,9 +1205,8 @@ DTEND;VALUE=DATE:18930608
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1893-01-21起（天秤座）至1893-06-08恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1318,9 +1217,8 @@ DTEND;VALUE=DATE:18930414
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1893-03-22起（白羊座）至1893-04-14恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1331,9 +1229,8 @@ DTEND;VALUE=DATE:18930818
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1893-07-25起（狮子座）至1893-08-18恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1344,9 +1241,8 @@ DTEND;VALUE=DATE:18940115
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1893-09-19起（双子座）至1894-01-15恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1357,9 +1253,8 @@ DTEND;VALUE=DATE:18931206
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1893-11-16起（射手座）至1893-12-06恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1370,9 +1265,8 @@ DTEND;VALUE=DATE:18940309
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1894-01-26起（双鱼座）至1894-03-09恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1383,9 +1277,8 @@ DTEND;VALUE=DATE:18940621
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1894-02-02起（天秤座）至1894-06-21恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1396,9 +1289,8 @@ DTEND;VALUE=DATE:18940327
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1894-03-04起（白羊座）至1894-03-27恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1409,9 +1301,8 @@ DTEND;VALUE=DATE:18940731
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1894-07-07起（狮子座）至1894-07-31恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1422,9 +1313,8 @@ DTEND;VALUE=DATE:18941121
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1894-09-15起（金牛座）至1894-11-21恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1435,9 +1325,8 @@ DTEND;VALUE=DATE:18950220
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1894-10-24起（巨蟹座）至1895-02-20恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1448,9 +1337,8 @@ DTEND;VALUE=DATE:18941119
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1894-10-30起（天蝎座）至1894-11-19恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1461,9 +1349,8 @@ DTEND;VALUE=DATE:18950704
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1895-02-14起（天蝎座）至1895-07-04恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1474,9 +1361,8 @@ DTEND;VALUE=DATE:18950310
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1895-02-16起（双鱼座）至1895-03-10恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1487,9 +1373,8 @@ DTEND;VALUE=DATE:18950712
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1895-06-18起（巨蟹座）至1895-07-12恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1500,9 +1385,8 @@ DTEND;VALUE=DATE:18951010
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1895-08-29起（天秤座）至1895-10-10恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1513,9 +1397,8 @@ DTEND;VALUE=DATE:18951103
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1895-10-14起（天蝎座）至1895-11-03恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1526,9 +1409,8 @@ DTEND;VALUE=DATE:18960324
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1895-11-25起（狮子座）至1896-03-24恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1539,9 +1421,8 @@ DTEND;VALUE=DATE:18960221
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1896-01-30起（水瓶座）至1896-02-21恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1552,9 +1433,8 @@ DTEND;VALUE=DATE:18960716
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1896-02-26起（天蝎座）至1896-07-16恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1565,9 +1445,8 @@ DTEND;VALUE=DATE:18960622
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1896-05-29起（双子座）至1896-06-22恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1578,9 +1457,8 @@ DTEND;VALUE=DATE:18961017
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1896-09-26起（天秤座）至1896-10-17恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1591,9 +1469,8 @@ DTEND;VALUE=DATE:18970116
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1896-11-02起（巨蟹座）至1897-01-16恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1604,9 +1481,8 @@ DTEND;VALUE=DATE:18970426
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1896-12-25起（处女座）至1897-04-26恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1617,9 +1493,8 @@ DTEND;VALUE=DATE:18970203
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1897-01-13起（水瓶座）至1897-02-03恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1630,9 +1505,8 @@ DTEND;VALUE=DATE:18970728
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1897-03-09起（射手座）至1897-07-28恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1643,9 +1517,8 @@ DTEND;VALUE=DATE:18970520
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1897-04-07起（金牛座）至1897-05-20恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1656,9 +1529,8 @@ DTEND;VALUE=DATE:18970602
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1897-05-09起（双子座）至1897-06-02恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1669,9 +1541,8 @@ DTEND;VALUE=DATE:18971001
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1897-09-09起（天秤座）至1897-10-01恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1682,9 +1553,8 @@ DTEND;VALUE=DATE:18980117
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1897-12-28起（摩羯座）至1898-01-17恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1695,9 +1565,8 @@ DTEND;VALUE=DATE:18980527
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1898-01-24起（天秤座）至1898-05-27恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1708,9 +1577,8 @@ DTEND;VALUE=DATE:18980809
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1898-03-21起（射手座）至1898-08-09恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1721,9 +1589,8 @@ DTEND;VALUE=DATE:18980514
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1898-04-20起（金牛座）至1898-05-14恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1734,9 +1601,8 @@ DTEND;VALUE=DATE:18980915
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1898-08-23起（处女座）至1898-09-15恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1747,9 +1613,8 @@ DTEND;VALUE=DATE:18981222
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1898-11-11起（射手座）至1898-12-22恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1760,9 +1625,8 @@ DTEND;VALUE=DATE:18990227
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1898-12-09起（狮子座）至1899-02-27恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1773,9 +1637,8 @@ DTEND;VALUE=DATE:18990101
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1898-12-12起（摩羯座）至1899-01-01恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1786,9 +1649,8 @@ DTEND;VALUE=DATE:18990627
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1899-02-23起（天蝎座）至1899-06-27恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1799,9 +1661,8 @@ DTEND;VALUE=DATE:18990425
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1899-04-02起（白羊座）至1899-04-25恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1812,9 +1673,8 @@ DTEND;VALUE=DATE:18990821
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1899-04-02起（射手座）至1899-08-21恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1825,9 +1685,8 @@ DTEND;VALUE=DATE:18990829
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1899-08-05起（处女座）至1899-08-29恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1838,9 +1697,8 @@ DTEND;VALUE=DATE:18991216
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1899-11-26起（射手座）至1899-12-16恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1851,9 +1709,8 @@ DTEND;VALUE=DATE:19000407
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1900-03-15起（白羊座）至1900-04-07恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1864,9 +1721,8 @@ DTEND;VALUE=DATE:19000729
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1900-03-27起（射手座）至1900-07-29恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1877,9 +1733,8 @@ DTEND;VALUE=DATE:19000902
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1900-04-14起（摩羯座）至1900-09-02恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1890,9 +1745,8 @@ DTEND;VALUE=DATE:19000730
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1900-06-16起（巨蟹座）至1900-07-30恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1903,9 +1757,8 @@ DTEND;VALUE=DATE:19000811
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1900-07-18起（狮子座）至1900-08-11恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1916,9 +1769,8 @@ DTEND;VALUE=DATE:19001129
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1900-11-09起（射手座）至1900-11-29恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1929,9 +1781,8 @@ DTEND;VALUE=DATE:19010404
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1901-01-13起（处女座）至1901-04-04恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1942,9 +1793,8 @@ DTEND;VALUE=DATE:19010321
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1901-02-26起（双鱼座）至1901-03-21恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1955,9 +1805,8 @@ DTEND;VALUE=DATE:19010914
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1901-04-26起（摩羯座）至1901-09-14恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1968,9 +1817,8 @@ DTEND;VALUE=DATE:19010830
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1901-04-30起（摩羯座）至1901-08-30恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1981,9 +1829,8 @@ DTEND;VALUE=DATE:19010724
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1901-06-30起（巨蟹座）至1901-07-24恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1994,9 +1841,8 @@ DTEND;VALUE=DATE:19011113
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1901-10-24起（天蝎座）至1901-11-13恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2007,9 +1853,8 @@ DTEND;VALUE=DATE:19020307
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1902-01-25起（双鱼座）至1902-03-07恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2020,9 +1865,8 @@ DTEND;VALUE=DATE:19020303
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1902-02-09起（双鱼座）至1902-03-03恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2033,9 +1877,8 @@ DTEND;VALUE=DATE:19020926
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1902-05-08起（摩羯座）至1902-09-26恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2046,9 +1889,8 @@ DTEND;VALUE=DATE:19021004
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1902-06-06起（水瓶座）至1902-10-04恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2059,9 +1901,8 @@ DTEND;VALUE=DATE:19020705
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1902-06-11起（巨蟹座）至1902-07-05恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2072,9 +1913,8 @@ DTEND;VALUE=DATE:19021028
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1902-10-07起（天蝎座）至1902-10-28恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2085,9 +1925,8 @@ DTEND;VALUE=DATE:19030214
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1903-01-24起（水瓶座）至1903-02-14恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2098,9 +1937,8 @@ DTEND;VALUE=DATE:19030509
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1903-02-18起（天秤座）至1903-05-09恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2111,9 +1949,8 @@ DTEND;VALUE=DATE:19031008
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1903-05-20起（水瓶座）至1903-10-08恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2124,9 +1961,8 @@ DTEND;VALUE=DATE:19030615
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1903-05-22起（双子座）至1903-06-15恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2137,9 +1973,8 @@ DTEND;VALUE=DATE:19031109
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1903-07-13起（双鱼座）至1903-11-09恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2150,9 +1985,8 @@ DTEND;VALUE=DATE:19031009
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1903-08-27起（天秤座）至1903-10-09恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2163,9 +1997,8 @@ DTEND;VALUE=DATE:19031012
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1903-09-20起（天秤座）至1903-10-12恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2176,9 +2009,8 @@ DTEND;VALUE=DATE:19040128
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1904-01-08起（水瓶座）至1904-01-28恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2189,9 +2021,8 @@ DTEND;VALUE=DATE:19040526
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1904-05-02起（金牛座）至1904-05-26恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2202,9 +2033,8 @@ DTEND;VALUE=DATE:19041019
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1904-06-01起（水瓶座）至1904-10-19恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2215,9 +2045,8 @@ DTEND;VALUE=DATE:19041215
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1904-08-20起（金牛座）至1904-12-15恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2228,9 +2057,8 @@ DTEND;VALUE=DATE:19040925
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1904-09-02起（天秤座）至1904-09-25恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2241,9 +2069,8 @@ DTEND;VALUE=DATE:19050111
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1904-12-22起（摩羯座）至1905-01-11恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2254,9 +2081,8 @@ DTEND;VALUE=DATE:19050617
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1905-04-02起（天蝎座）至1905-06-17恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2267,9 +2093,8 @@ DTEND;VALUE=DATE:19050518
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1905-04-06起（金牛座）至1905-05-18恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2280,9 +2105,8 @@ DTEND;VALUE=DATE:19050507
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1905-04-13起（金牛座）至1905-05-07恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2293,9 +2117,8 @@ DTEND;VALUE=DATE:19051031
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1905-06-13起（双鱼座）至1905-10-31恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2306,9 +2129,8 @@ DTEND;VALUE=DATE:19050908
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1905-08-16起（处女座）至1905-09-08恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2319,9 +2141,8 @@ DTEND;VALUE=DATE:19060121
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1905-09-25起（双子座）至1906-01-21恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2332,9 +2153,8 @@ DTEND;VALUE=DATE:19051226
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1905-12-06起（摩羯座）至1905-12-26恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2345,9 +2165,8 @@ DTEND;VALUE=DATE:19060418
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1906-03-26起（白羊座）至1906-04-18恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2358,9 +2177,8 @@ DTEND;VALUE=DATE:19061112
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1906-06-26起（双鱼座）至1906-11-12恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2371,9 +2189,8 @@ DTEND;VALUE=DATE:19060822
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1906-07-29起（狮子座）至1906-08-22恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2384,9 +2201,8 @@ DTEND;VALUE=DATE:19070225
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1906-10-29起（巨蟹座）至1907-02-25恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2397,9 +2213,8 @@ DTEND;VALUE=DATE:19061220
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1906-11-09起（射手座）至1906-12-20恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2410,9 +2225,8 @@ DTEND;VALUE=DATE:19061209
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1906-11-20起（射手座）至1906-12-09恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2423,9 +2237,8 @@ DTEND;VALUE=DATE:19070331
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1907-03-08起（白羊座）至1907-03-31恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2436,9 +2249,8 @@ DTEND;VALUE=DATE:19070809
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1907-06-05起（摩羯座）至1907-08-09恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2449,9 +2261,8 @@ DTEND;VALUE=DATE:19071125
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1907-07-10起（双鱼座）至1907-11-25恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2462,9 +2273,8 @@ DTEND;VALUE=DATE:19070804
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1907-07-11起（狮子座）至1907-08-04恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2475,9 +2285,8 @@ DTEND;VALUE=DATE:19071123
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1907-11-03起（射手座）至1907-11-23恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2488,9 +2297,8 @@ DTEND;VALUE=DATE:19080330
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1907-12-01起（狮子座）至1908-03-30恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2501,9 +2309,8 @@ DTEND;VALUE=DATE:19080313
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1908-02-20起（双鱼座）至1908-03-13恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2514,9 +2321,8 @@ DTEND;VALUE=DATE:19080727
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1908-06-14起（巨蟹座）至1908-07-27恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2527,9 +2333,8 @@ DTEND;VALUE=DATE:19080716
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1908-06-21起（巨蟹座）至1908-07-16恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2540,9 +2345,8 @@ DTEND;VALUE=DATE:19081207
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1908-07-22起（白羊座）至1908-12-07恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2553,9 +2357,8 @@ DTEND;VALUE=DATE:19081106
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1908-10-17起（天蝎座）至1908-11-06恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2566,9 +2369,8 @@ DTEND;VALUE=DATE:19090501
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1908-12-30起（处女座）至1909-05-01恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2579,9 +2381,8 @@ DTEND;VALUE=DATE:19090224
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1909-02-02起（水瓶座）至1909-02-24恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2592,9 +2393,8 @@ DTEND;VALUE=DATE:19090626
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1909-06-02起（双子座）至1909-06-26恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2605,9 +2405,8 @@ DTEND;VALUE=DATE:19091220
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1909-08-05起（白羊座）至1909-12-20恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2618,9 +2417,8 @@ DTEND;VALUE=DATE:19091024
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1909-08-23起（白羊座）至1909-10-24恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2631,9 +2429,8 @@ DTEND;VALUE=DATE:19091021
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1909-09-30起（天秤座）至1909-10-21恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2644,9 +2441,8 @@ DTEND;VALUE=DATE:19100207
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1910-01-17起（水瓶座）至1910-02-07恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2657,9 +2453,8 @@ DTEND;VALUE=DATE:19100305
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1910-01-22起（双鱼座）至1910-03-05恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2670,9 +2465,8 @@ DTEND;VALUE=DATE:19100601
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1910-01-29起（天秤座）至1910-06-01恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2683,9 +2477,8 @@ DTEND;VALUE=DATE:19100607
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1910-05-14起（双子座）至1910-06-07恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2696,9 +2489,8 @@ DTEND;VALUE=DATE:19110102
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1910-08-19起（金牛座）至1911-01-02恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2709,9 +2501,8 @@ DTEND;VALUE=DATE:19101005
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1910-09-13起（天秤座）至1910-10-05恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2722,9 +2513,8 @@ DTEND;VALUE=DATE:19110121
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1911-01-01起（摩羯座）至1911-01-21恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2735,9 +2525,8 @@ DTEND;VALUE=DATE:19110702
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1911-03-01起（天蝎座）至1911-07-02恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2748,9 +2537,8 @@ DTEND;VALUE=DATE:19110518
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1911-04-24起（金牛座）至1911-05-18恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2761,9 +2549,8 @@ DTEND;VALUE=DATE:19111006
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1911-08-25起（天秤座）至1911-10-06恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2774,9 +2561,8 @@ DTEND;VALUE=DATE:19110918
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1911-08-27起（处女座）至1911-09-18恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2787,9 +2573,8 @@ DTEND;VALUE=DATE:19120116
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1911-09-03起（金牛座）至1912-01-16恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2800,9 +2585,8 @@ DTEND;VALUE=DATE:19111229
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1911-10-18起（双子座）至1911-12-29恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2813,9 +2597,8 @@ DTEND;VALUE=DATE:19120105
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1911-12-16起（摩羯座）至1912-01-05恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2826,9 +2609,8 @@ DTEND;VALUE=DATE:19120802
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1912-04-01起（射手座）至1912-08-02恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2839,9 +2621,8 @@ DTEND;VALUE=DATE:19120429
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1912-04-05起（金牛座）至1912-04-29恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2852,9 +2633,8 @@ DTEND;VALUE=DATE:19120901
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1912-08-08起（处女座）至1912-09-01恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2865,9 +2645,8 @@ DTEND;VALUE=DATE:19130128
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1912-09-16起（双子座）至1913-01-28恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2878,9 +2657,8 @@ DTEND;VALUE=DATE:19121218
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1912-11-29起（射手座）至1912-12-18恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2891,9 +2669,8 @@ DTEND;VALUE=DATE:19130410
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1913-03-18起（白羊座）至1913-04-10恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2904,9 +2681,8 @@ DTEND;VALUE=DATE:19130516
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1913-04-03起（金牛座）至1913-05-16恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2917,9 +2693,8 @@ DTEND;VALUE=DATE:19130904
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1913-05-05起（摩羯座）至1913-09-04恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2930,9 +2705,8 @@ DTEND;VALUE=DATE:19130814
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1913-07-21起（狮子座）至1913-08-14恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2943,9 +2717,8 @@ DTEND;VALUE=DATE:19140212
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1913-10-01起（双子座）至1914-02-12恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2956,9 +2729,8 @@ DTEND;VALUE=DATE:19131202
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1913-11-12起（射手座）至1913-12-02恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2969,9 +2741,8 @@ DTEND;VALUE=DATE:19140213
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1913-11-26起（巨蟹座）至1914-02-13恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2982,9 +2753,8 @@ DTEND;VALUE=DATE:19140324
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1914-03-01起（双鱼座）至1914-03-24恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2995,9 +2765,8 @@ DTEND;VALUE=DATE:19141009
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1914-06-11起（水瓶座）至1914-10-09恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3008,9 +2777,8 @@ DTEND;VALUE=DATE:19140727
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1914-07-03起（狮子座）至1914-07-27恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3021,9 +2789,8 @@ DTEND;VALUE=DATE:19150226
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1914-10-15起（巨蟹座）至1915-02-26恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3034,9 +2801,8 @@ DTEND;VALUE=DATE:19141116
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1914-10-27起（天蝎座）至1914-11-16恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3047,9 +2813,8 @@ DTEND;VALUE=DATE:19141218
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1914-11-07起（射手座）至1914-12-18恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3060,9 +2825,8 @@ DTEND;VALUE=DATE:19150306
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1915-02-12起（双鱼座）至1915-03-06恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3073,9 +2837,8 @@ DTEND;VALUE=DATE:19150708
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1915-06-14起（巨蟹座）至1915-07-08恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3086,9 +2849,8 @@ DTEND;VALUE=DATE:19151114
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1915-07-19起（双鱼座）至1915-11-14恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3099,9 +2861,8 @@ DTEND;VALUE=DATE:19151031
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1915-10-10起（天蝎座）至1915-10-31恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3112,9 +2873,8 @@ DTEND;VALUE=DATE:19160311
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1915-10-30起（巨蟹座）至1916-03-11恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3125,9 +2885,8 @@ DTEND;VALUE=DATE:19160321
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1915-12-31起（处女座）至1916-03-21恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3138,9 +2897,8 @@ DTEND;VALUE=DATE:19160217
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1916-01-27起（水瓶座）至1916-02-17恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3151,9 +2909,8 @@ DTEND;VALUE=DATE:19160618
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1916-05-25起（双子座）至1916-06-18恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3164,9 +2921,8 @@ DTEND;VALUE=DATE:19160725
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1916-06-12起（巨蟹座）至1916-07-25恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3177,9 +2933,8 @@ DTEND;VALUE=DATE:19161220
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1916-08-25起（金牛座）至1916-12-20恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3190,9 +2945,8 @@ DTEND;VALUE=DATE:19161014
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1916-09-22起（天秤座）至1916-10-14恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3203,9 +2957,8 @@ DTEND;VALUE=DATE:19170326
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1916-11-12起（狮子座）至1917-03-26恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3216,9 +2969,8 @@ DTEND;VALUE=DATE:19170130
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1917-01-10起（水瓶座）至1917-01-30恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3229,9 +2981,8 @@ DTEND;VALUE=DATE:19170529
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1917-05-05起（双子座）至1917-05-29恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3242,9 +2993,8 @@ DTEND;VALUE=DATE:19170928
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1917-09-05起（天秤座）至1917-09-28恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3255,9 +3005,8 @@ DTEND;VALUE=DATE:19180126
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1917-09-30起（双子座）至1918-01-26恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3268,9 +3017,8 @@ DTEND;VALUE=DATE:19180409
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1917-11-26起（狮子座）至1918-04-09恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3281,9 +3029,8 @@ DTEND;VALUE=DATE:19180114
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1917-12-25起（摩羯座）至1918-01-14恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3294,9 +3041,8 @@ DTEND;VALUE=DATE:19180302
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1918-01-20起（水瓶座）至1918-03-02恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3307,9 +3053,8 @@ DTEND;VALUE=DATE:19180425
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1918-02-03起（天秤座）至1918-04-25恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3320,9 +3065,8 @@ DTEND;VALUE=DATE:19180510
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1918-04-16起（金牛座）至1918-05-10恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3333,9 +3077,8 @@ DTEND;VALUE=DATE:19180911
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1918-08-19起（处女座）至1918-09-11恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3346,9 +3089,8 @@ DTEND;VALUE=DATE:19190302
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1918-11-03起（巨蟹座）至1919-03-02恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3359,9 +3101,8 @@ DTEND;VALUE=DATE:19181228
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1918-12-09起（摩羯座）至1918-12-28恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3372,9 +3113,8 @@ DTEND;VALUE=DATE:19190423
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1918-12-09起（狮子座）至1919-04-23恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3385,9 +3125,8 @@ DTEND;VALUE=DATE:19190421
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1919-03-29起（白羊座）至1919-04-21恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3398,9 +3137,8 @@ DTEND;VALUE=DATE:19190825
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1919-08-01起（处女座）至1919-08-25恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3411,9 +3149,8 @@ DTEND;VALUE=DATE:19191004
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1919-08-22起（处女座）至1919-10-04恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3424,9 +3161,8 @@ DTEND;VALUE=DATE:19191212
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1919-11-22起（射手座）至1919-12-12恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3437,9 +3173,8 @@ DTEND;VALUE=DATE:19200404
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1919-12-05起（狮子座）至1920-04-04恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3450,9 +3185,8 @@ DTEND;VALUE=DATE:19200507
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1919-12-23起（处女座）至1920-05-07恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3463,9 +3197,8 @@ DTEND;VALUE=DATE:19200402
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1920-03-10起（白羊座）至1920-04-02恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3476,9 +3209,8 @@ DTEND;VALUE=DATE:19200531
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1920-03-15起（天蝎座）至1920-05-31恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3489,9 +3221,8 @@ DTEND;VALUE=DATE:19200806
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1920-07-13起（狮子座）至1920-08-06恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3502,9 +3233,8 @@ DTEND;VALUE=DATE:19201125
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1920-11-05起（射手座）至1920-11-25恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3515,9 +3245,8 @@ DTEND;VALUE=DATE:19210505
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1921-01-03起（处女座）至1921-05-05恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3528,9 +3257,8 @@ DTEND;VALUE=DATE:19210520
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1921-01-04起（处女座）至1921-05-20恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3541,9 +3269,8 @@ DTEND;VALUE=DATE:19210316
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1921-02-21起（双鱼座）至1921-03-16恢复
- 顺行（双鱼座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双鱼座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3554,9 +3281,8 @@ DTEND;VALUE=DATE:19210514
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1921-04-01起（金牛座）至1921-05-14恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3567,9 +3293,8 @@ DTEND;VALUE=DATE:19210719
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1921-06-25起（巨蟹座）至1921-07-19恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3580,9 +3305,8 @@ DTEND;VALUE=DATE:19211109
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1921-10-19起（天蝎座）至1921-11-09恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3593,9 +3317,8 @@ DTEND;VALUE=DATE:19220603
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1922-01-17起（天秤座）至1922-06-03恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3606,9 +3329,8 @@ DTEND;VALUE=DATE:19220606
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1922-02-02起（天秤座）至1922-06-06恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3619,9 +3341,8 @@ DTEND;VALUE=DATE:19220227
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1922-02-05起（双鱼座）至1922-02-27恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3632,9 +3353,8 @@ DTEND;VALUE=DATE:19220717
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1922-05-08起（射手座）至1922-07-17恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3645,9 +3365,8 @@ DTEND;VALUE=DATE:19220629
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1922-06-05起（巨蟹座）至1922-06-29恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3658,9 +3377,8 @@ DTEND;VALUE=DATE:19221024
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1922-10-03起（天蝎座）至1922-10-24恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3671,9 +3389,8 @@ DTEND;VALUE=DATE:19221215
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1922-11-04起（射手座）至1922-12-15恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3684,9 +3401,8 @@ DTEND;VALUE=DATE:19230210
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1923-01-20起（水瓶座）至1923-02-10恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3697,9 +3413,8 @@ DTEND;VALUE=DATE:19230616
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1923-01-29起（天秤座）至1923-06-16恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3710,9 +3425,8 @@ DTEND;VALUE=DATE:19230707
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1923-03-05起（天蝎座）至1923-07-07恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3723,9 +3437,8 @@ DTEND;VALUE=DATE:19230610
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1923-05-17起（双子座）至1923-06-10恢复
- 顺行（双子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（双子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3736,9 +3449,8 @@ DTEND;VALUE=DATE:19231008
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1923-09-16起（天秤座）至1923-10-08恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3749,9 +3461,8 @@ DTEND;VALUE=DATE:19240124
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1924-01-04起（水瓶座）至1924-01-24恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3762,9 +3473,8 @@ DTEND;VALUE=DATE:19240629
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1924-02-11起（天蝎座）至1924-06-29恢复
- 顺行（天秤座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天秤座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3775,9 +3485,8 @@ DTEND;VALUE=DATE:19240807
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1924-04-06起（射手座）至1924-08-07恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3788,9 +3497,8 @@ DTEND;VALUE=DATE:19240521
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1924-04-27起（金牛座）至1924-05-21恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3801,9 +3509,8 @@ DTEND;VALUE=DATE:19240723
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1924-06-10起（巨蟹座）至1924-07-23恢复
- 顺行（巨蟹座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（巨蟹座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3814,9 +3521,8 @@ DTEND;VALUE=DATE:19240922
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1924-07-24起（双鱼座）至1924-09-22恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3827,9 +3533,8 @@ DTEND;VALUE=DATE:19240920
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1924-08-29起（处女座）至1924-09-20恢复
- 顺行（处女座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（处女座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3840,9 +3545,8 @@ DTEND;VALUE=DATE:19250106
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1924-12-18起（摩羯座）至1925-01-06恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3853,9 +3557,8 @@ DTEND;VALUE=DATE:19250711
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1925-02-22起（天蝎座）至1925-07-11恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3866,9 +3569,8 @@ DTEND;VALUE=DATE:19250502
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1925-04-08起（金牛座）至1925-05-02恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3879,9 +3581,8 @@ DTEND;VALUE=DATE:19250909
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1925-05-10起（摩羯座）至1925-09-09恢复
- 顺行（摩羯座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（摩羯座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3892,9 +3593,8 @@ DTEND;VALUE=DATE:19250904
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1925-08-11起（处女座）至1925-09-04恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3905,9 +3605,8 @@ DTEND;VALUE=DATE:19251221
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1925-12-01起（射手座）至1925-12-21恢复
- 顺行（射手座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（射手座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3918,9 +3617,8 @@ DTEND;VALUE=DATE:19260228
 SUMMARY:金星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:金星逆行：1926-01-17起（水瓶座）至1926-02-28恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3931,9 +3629,8 @@ DTEND;VALUE=DATE:19260724
 SUMMARY:土星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:土星逆行：1926-03-06起（天蝎座）至1926-07-24恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3944,9 +3641,8 @@ DTEND;VALUE=DATE:19260413
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1926-03-21起（白羊座）至1926-04-13恢复
- 顺行（白羊座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（白羊座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3957,9 +3653,8 @@ DTEND;VALUE=DATE:19261014
 SUMMARY:木星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:木星逆行：1926-06-16起（水瓶座）至1926-10-14恢复
- 顺行（水瓶座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（水瓶座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3970,9 +3665,8 @@ DTEND;VALUE=DATE:19260817
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1926-07-24起（狮子座）至1926-08-17恢复
- 顺行（狮子座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（狮子座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3983,9 +3677,8 @@ DTEND;VALUE=DATE:19261207
 SUMMARY:火星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:火星逆行：1926-09-29起（金牛座）至1926-12-07恢复
- 顺行（金牛座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（金牛座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3996,9 +3689,8 @@ DTEND;VALUE=DATE:19261205
 SUMMARY:水星逆行
 CATEGORIES:行星逆行
 DESCRIPTION:水星逆行：1926-11-15起（射手座）至1926-12-05恢复
- 顺行（天蝎座），日期为北京时间约数。行星逆行是地
- 球与行星相对运动造成的视运动现象，占星说法供文化
- 参考。
+ 顺行（天蝎座），日期为北京时间约数。逆行是地球与
+ 行星相对运动造成的现象，占星说法供文化参考。
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -5,938 +5,907 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:针灸·子午流注
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:子午流注纳甲法逐日按时开穴：60天干支循环重
- 复至2177年，订阅链接不变。传统针灸理论推算，供参考
- 学习，不替代就医。
+X-WR-CALDESC:子午流注纳甲法逐日按时开穴，60天干支循环。
+ 传统针灸理论推算，供参考学习，不替代就医。
 REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT
-UID:acu-27e712c93969fce9@muse
+UID:acu-5074e7db5855df9c@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART;VALUE=DATE:20231118
+DTEND;VALUE=DATE:20231119
 SUMMARY:庚辰日·大肠经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：庚辰日，大肠经值日。逐日按
- 时开穴：庚辰时大肠经井穴商阳；壬午时膀胱经荥穴通
- 谷；甲申时胆经输穴足临泣，返本大肠经原穴合谷；丙
- 戌时小肠经经穴阳谷；戊子时胃经合穴足三里；庚寅时
- 三焦经合穴天井。时辰按北京时间。传统推算供参考，
- 不替代就医。
+DESCRIPTION:庚辰日，大肠经值日\n逐日按时开穴（北京时间
+ ）：\n庚辰时：大肠经井穴商阳\n壬午时：膀胱经荥穴通
+ 谷\n甲申时：胆经输穴足临泣，返本大肠经原穴合谷\n丙
+ 戌时：小肠经经穴阳谷\n戊子时：胃经合穴足三里\n庚寅
+ 时：三焦经合穴天井\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-03ced00b6445c7b2@muse
+UID:acu-3470054b8bc94f49@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
 SUMMARY:辛巳日·肺经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：辛巳日，肺经值日。逐日按时
- 开穴：辛卯时肺经井穴少商；癸巳时肾经荥穴然谷；乙
- 未时肝经输穴太冲，返本肺经原穴太渊；丁酉时心经经
- 穴灵道；己亥时脾经合穴阴陵泉；辛丑时心包经合穴曲
- 泽。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:辛巳日，肺经值日\n逐日按时开穴（北京时间）
+ ：\n辛卯时：肺经井穴少商\n癸巳时：肾经荥穴然谷\n乙
+ 未时：肝经输穴太冲，返本肺经原穴太渊\n丁酉时：心
+ 经经穴灵道\n己亥时：脾经合穴阴陵泉\n辛丑时：心包经
+ 合穴曲泽\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-6b9b48b2c7b6aa3b@muse
+UID:acu-41c59c2fadd911ba@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
+DTSTART;VALUE=DATE:20231120
+DTEND;VALUE=DATE:20231121
 SUMMARY:壬午日·膀胱经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：壬午日，膀胱经值日。逐日按
- 时开穴：壬寅时膀胱经井穴至阴；甲辰时胆经荥穴侠溪
- ；丙午时小肠经输穴后溪，返本膀胱经原穴京骨；戊申
- 时胃经经穴解溪；庚戌时大肠经合穴曲池；壬子时三焦
- 经井穴关冲。时辰按北京时间。传统推算供参考，不替
- 代就医。
+DESCRIPTION:壬午日，膀胱经值日\n逐日按时开穴（北京时间
+ ）：\n壬寅时：膀胱经井穴至阴\n甲辰时：胆经荥穴侠溪
+ \n丙午时：小肠经输穴后溪，返本膀胱经原穴京骨\n戊申
+ 时：胃经经穴解溪\n庚戌时：大肠经合穴曲池\n壬子时：
+ 三焦经井穴关冲\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-af32b7bac792eea7@muse
+UID:acu-971ea42e7c070ed7@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
+DTSTART;VALUE=DATE:20231121
+DTEND;VALUE=DATE:20231122
 SUMMARY:癸未日·肾经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：癸未日，肾经值日。逐日按时
- 开穴：癸亥时肾经井穴涌泉；乙丑时肝经荥穴行间；丁
- 卯时心经输穴神门，返本肾经原穴太溪；己巳时脾经经
- 穴商丘；辛未时肺经合穴尺泽；癸酉时心包经荥穴中冲
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:癸未日，肾经值日\n逐日按时开穴（北京时间）
+ ：\n癸亥时：肾经井穴涌泉\n乙丑时：肝经荥穴行间\n丁
+ 卯时：心经输穴神门，返本肾经原穴太溪\n己巳时：脾
+ 经经穴商丘\n辛未时：肺经合穴尺泽\n癸酉时：心包经荥
+ 穴中冲\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-1b19cf8752b643ea@muse
+UID:acu-4932fab629492606@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
+DTSTART;VALUE=DATE:20231122
+DTEND;VALUE=DATE:20231123
 SUMMARY:甲申日·胆经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：甲申日，胆经值日。逐日按时
- 开穴：甲戌时胆经井穴足窍阴；丙子时小肠经荥穴前谷
- ；戊寅时胃经输穴陷谷，返本胆经原穴丘墟；庚辰时大
- 肠经经穴阳溪；壬午时膀胱经合穴委中；甲申时三焦经
- 荥穴液门。时辰按北京时间。传统推算供参考，不替代
- 就医。
+DESCRIPTION:甲申日，胆经值日\n逐日按时开穴（北京时间）
+ ：\n甲戌时：胆经井穴足窍阴\n丙子时：小肠经荥穴前谷
+ \n戊寅时：胃经输穴陷谷，返本胆经原穴丘墟\n庚辰时：
+ 大肠经经穴阳溪\n壬午时：膀胱经合穴委中\n甲申时：三
+ 焦经荥穴液门\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-85e6def7628697d0@muse
+UID:acu-0967931416ec388b@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
+DTSTART;VALUE=DATE:20231123
+DTEND;VALUE=DATE:20231124
 SUMMARY:乙酉日·肝经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：乙酉日，肝经值日。逐日按时
- 开穴：乙酉时肝经井穴大敦；丁亥时心经荥穴少府；己
- 丑时脾经输穴太白，返本肝经原穴太冲；辛卯时肺经经
- 穴经渠；癸巳时肾经合穴阴谷；乙未时心包经荥穴劳宫
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:乙酉日，肝经值日\n逐日按时开穴（北京时间）
+ ：\n乙酉时：肝经井穴大敦\n丁亥时：心经荥穴少府\n己
+ 丑时：脾经输穴太白，返本肝经原穴太冲\n辛卯时：肺
+ 经经穴经渠\n癸巳时：肾经合穴阴谷\n乙未时：心包经荥
+ 穴劳宫\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-34957978d2f9560e@muse
+UID:acu-e3abf980fffd77f1@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
+DTSTART;VALUE=DATE:20231124
+DTEND;VALUE=DATE:20231125
 SUMMARY:丙戌日·小肠经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：丙戌日，小肠经值日。逐日按
- 时开穴：丙申时小肠经井穴少泽；戊戌时胃经荥穴内庭
- ；庚子时大肠经输穴三间，返本小肠经原穴腕骨；壬寅
- 时膀胱经经穴昆仑；甲辰时胆经合穴阳陵泉；丙午时三
- 焦经输穴中渚。时辰按北京时间。传统推算供参考，不
- 替代就医。
+DESCRIPTION:丙戌日，小肠经值日\n逐日按时开穴（北京时间
+ ）：\n丙申时：小肠经井穴少泽\n戊戌时：胃经荥穴内庭
+ \n庚子时：大肠经输穴三间，返本小肠经原穴腕骨\n壬寅
+ 时：膀胱经经穴昆仑\n甲辰时：胆经合穴阳陵泉\n丙午时
+ ：三焦经输穴中渚\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-6ae68edd5e08936e@muse
+UID:acu-a4a50019914eba45@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
 SUMMARY:丁亥日·心经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：丁亥日，心经值日。逐日按时
- 开穴：丁未时心经井穴少冲；己酉时脾经荥穴大都；辛
- 亥时肺经输穴太渊，返本心经原穴神门；癸丑时肾经经
- 穴复溜；乙卯时肝经合穴曲泉；丁巳时心包经输穴大陵
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:丁亥日，心经值日\n逐日按时开穴（北京时间）
+ ：\n丁未时：心经井穴少冲\n己酉时：脾经荥穴大都\n辛
+ 亥时：肺经输穴太渊，返本心经原穴神门\n癸丑时：肾
+ 经经穴复溜\n乙卯时：肝经合穴曲泉\n丁巳时：心包经输
+ 穴大陵\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-2a825ff04651dd67@muse
+UID:acu-3c22e4baa87e7e51@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
 SUMMARY:戊子日·胃经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：戊子日，胃经值日。逐日按时
- 开穴：戊午时胃经井穴厉兑；庚申时大肠经荥穴二间；
- 壬戌时膀胱经输穴束骨，返本胃经原穴冲阳；甲子时胆
- 经经穴阳辅；丙寅时小肠经合穴小海；戊辰时三焦经经
- 穴支沟。时辰按北京时间。传统推算供参考，不替代就
- 医。
+DESCRIPTION:戊子日，胃经值日\n逐日按时开穴（北京时间）
+ ：\n戊午时：胃经井穴厉兑\n庚申时：大肠经荥穴二间\n
+ 壬戌时：膀胱经输穴束骨，返本胃经原穴冲阳\n甲子时
+ ：胆经经穴阳辅\n丙寅时：小肠经合穴小海\n戊辰时：三
+ 焦经经穴支沟\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-6df46747c48fd91d@muse
+UID:acu-1e335511821fa98d@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART;VALUE=DATE:20231127
+DTEND;VALUE=DATE:20231128
 SUMMARY:己丑日·脾经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：己丑日，脾经值日。逐日按时
- 开穴：己巳时脾经井穴隐白；辛未时肺经荥穴鱼际；癸
- 酉时肾经输穴太溪，返本脾经原穴太白；乙亥时肝经经
- 穴中封；丁丑时心经合穴少海；己卯时心包经经穴间使
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:己丑日，脾经值日\n逐日按时开穴（北京时间）
+ ：\n己巳时：脾经井穴隐白\n辛未时：肺经荥穴鱼际\n癸
+ 酉时：肾经输穴太溪，返本脾经原穴太白\n乙亥时：肝
+ 经经穴中封\n丁丑时：心经合穴少海\n己卯时：心包经经
+ 穴间使\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-5554911a1815eb01@muse
+UID:acu-2cb963786d2a9c8b@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+DTSTART;VALUE=DATE:20231128
+DTEND;VALUE=DATE:20231129
 SUMMARY:庚寅日·大肠经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：庚寅日，大肠经值日。逐日按
- 时开穴：庚辰时大肠经井穴商阳；壬午时膀胱经荥穴通
- 谷；甲申时胆经输穴足临泣，返本大肠经原穴合谷；丙
- 戌时小肠经经穴阳谷；戊子时胃经合穴足三里；庚寅时
- 三焦经合穴天井。时辰按北京时间。传统推算供参考，
- 不替代就医。
+DESCRIPTION:庚寅日，大肠经值日\n逐日按时开穴（北京时间
+ ）：\n庚辰时：大肠经井穴商阳\n壬午时：膀胱经荥穴通
+ 谷\n甲申时：胆经输穴足临泣，返本大肠经原穴合谷\n丙
+ 戌时：小肠经经穴阳谷\n戊子时：胃经合穴足三里\n庚寅
+ 时：三焦经合穴天井\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-3e6b73ea36a66566@muse
+UID:acu-30ae9e8459528997@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
+DTSTART;VALUE=DATE:20231129
+DTEND;VALUE=DATE:20231130
 SUMMARY:辛卯日·肺经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：辛卯日，肺经值日。逐日按时
- 开穴：辛卯时肺经井穴少商；癸巳时肾经荥穴然谷；乙
- 未时肝经输穴太冲，返本肺经原穴太渊；丁酉时心经经
- 穴灵道；己亥时脾经合穴阴陵泉；辛丑时心包经合穴曲
- 泽。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:辛卯日，肺经值日\n逐日按时开穴（北京时间）
+ ：\n辛卯时：肺经井穴少商\n癸巳时：肾经荥穴然谷\n乙
+ 未时：肝经输穴太冲，返本肺经原穴太渊\n丁酉时：心
+ 经经穴灵道\n己亥时：脾经合穴阴陵泉\n辛丑时：心包经
+ 合穴曲泽\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-633b2b000afcb01d@muse
+UID:acu-f19066e4a792c918@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
+DTSTART;VALUE=DATE:20231130
+DTEND;VALUE=DATE:20231201
 SUMMARY:壬辰日·膀胱经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：壬辰日，膀胱经值日。逐日按
- 时开穴：壬寅时膀胱经井穴至阴；甲辰时胆经荥穴侠溪
- ；丙午时小肠经输穴后溪，返本膀胱经原穴京骨；戊申
- 时胃经经穴解溪；庚戌时大肠经合穴曲池；壬子时三焦
- 经井穴关冲。时辰按北京时间。传统推算供参考，不替
- 代就医。
+DESCRIPTION:壬辰日，膀胱经值日\n逐日按时开穴（北京时间
+ ）：\n壬寅时：膀胱经井穴至阴\n甲辰时：胆经荥穴侠溪
+ \n丙午时：小肠经输穴后溪，返本膀胱经原穴京骨\n戊申
+ 时：胃经经穴解溪\n庚戌时：大肠经合穴曲池\n壬子时：
+ 三焦经井穴关冲\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-89a3615283960233@muse
+UID:acu-fcec13a722b4540c@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
+DTSTART;VALUE=DATE:20231201
+DTEND;VALUE=DATE:20231202
 SUMMARY:癸巳日·肾经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：癸巳日，肾经值日。逐日按时
- 开穴：癸亥时肾经井穴涌泉；乙丑时肝经荥穴行间；丁
- 卯时心经输穴神门，返本肾经原穴太溪；己巳时脾经经
- 穴商丘；辛未时肺经合穴尺泽；癸酉时心包经荥穴中冲
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:癸巳日，肾经值日\n逐日按时开穴（北京时间）
+ ：\n癸亥时：肾经井穴涌泉\n乙丑时：肝经荥穴行间\n丁
+ 卯时：心经输穴神门，返本肾经原穴太溪\n己巳时：脾
+ 经经穴商丘\n辛未时：肺经合穴尺泽\n癸酉时：心包经荥
+ 穴中冲\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-1f0f5d121996e4f1@muse
+UID:acu-1d8fdf021f704bb0@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
+DTSTART;VALUE=DATE:20231202
+DTEND;VALUE=DATE:20231203
 SUMMARY:甲午日·胆经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：甲午日，胆经值日。逐日按时
- 开穴：甲戌时胆经井穴足窍阴；丙子时小肠经荥穴前谷
- ；戊寅时胃经输穴陷谷，返本胆经原穴丘墟；庚辰时大
- 肠经经穴阳溪；壬午时膀胱经合穴委中；甲申时三焦经
- 荥穴液门。时辰按北京时间。传统推算供参考，不替代
- 就医。
+DESCRIPTION:甲午日，胆经值日\n逐日按时开穴（北京时间）
+ ：\n甲戌时：胆经井穴足窍阴\n丙子时：小肠经荥穴前谷
+ \n戊寅时：胃经输穴陷谷，返本胆经原穴丘墟\n庚辰时：
+ 大肠经经穴阳溪\n壬午时：膀胱经合穴委中\n甲申时：三
+ 焦经荥穴液门\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-0a3c75b94562a3eb@muse
+UID:acu-edfb5b10d986b78d@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
+DTSTART;VALUE=DATE:20231203
+DTEND;VALUE=DATE:20231204
 SUMMARY:乙未日·肝经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：乙未日，肝经值日。逐日按时
- 开穴：乙酉时肝经井穴大敦；丁亥时心经荥穴少府；己
- 丑时脾经输穴太白，返本肝经原穴太冲；辛卯时肺经经
- 穴经渠；癸巳时肾经合穴阴谷；乙未时心包经荥穴劳宫
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:乙未日，肝经值日\n逐日按时开穴（北京时间）
+ ：\n乙酉时：肝经井穴大敦\n丁亥时：心经荥穴少府\n己
+ 丑时：脾经输穴太白，返本肝经原穴太冲\n辛卯时：肺
+ 经经穴经渠\n癸巳时：肾经合穴阴谷\n乙未时：心包经荥
+ 穴劳宫\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-97569eefd094a6cc@muse
+UID:acu-e99bcee45a39e52b@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+DTSTART;VALUE=DATE:20231204
+DTEND;VALUE=DATE:20231205
 SUMMARY:丙申日·小肠经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：丙申日，小肠经值日。逐日按
- 时开穴：丙申时小肠经井穴少泽；戊戌时胃经荥穴内庭
- ；庚子时大肠经输穴三间，返本小肠经原穴腕骨；壬寅
- 时膀胱经经穴昆仑；甲辰时胆经合穴阳陵泉；丙午时三
- 焦经输穴中渚。时辰按北京时间。传统推算供参考，不
- 替代就医。
+DESCRIPTION:丙申日，小肠经值日\n逐日按时开穴（北京时间
+ ）：\n丙申时：小肠经井穴少泽\n戊戌时：胃经荥穴内庭
+ \n庚子时：大肠经输穴三间，返本小肠经原穴腕骨\n壬寅
+ 时：膀胱经经穴昆仑\n甲辰时：胆经合穴阳陵泉\n丙午时
+ ：三焦经输穴中渚\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-79bb78f105bdd417@muse
+UID:acu-376fbd3fb54ee39a@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270118
-DTEND;VALUE=DATE:20270119
+DTSTART;VALUE=DATE:20231205
+DTEND;VALUE=DATE:20231206
 SUMMARY:丁酉日·心经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：丁酉日，心经值日。逐日按时
- 开穴：丁未时心经井穴少冲；己酉时脾经荥穴大都；辛
- 亥时肺经输穴太渊，返本心经原穴神门；癸丑时肾经经
- 穴复溜；乙卯时肝经合穴曲泉；丁巳时心包经输穴大陵
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:丁酉日，心经值日\n逐日按时开穴（北京时间）
+ ：\n丁未时：心经井穴少冲\n己酉时：脾经荥穴大都\n辛
+ 亥时：肺经输穴太渊，返本心经原穴神门\n癸丑时：肾
+ 经经穴复溜\n乙卯时：肝经合穴曲泉\n丁巳时：心包经输
+ 穴大陵\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-d3027f97fb39e6f2@muse
+UID:acu-8df1e313ed8e531a@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
 SUMMARY:戊戌日·胃经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：戊戌日，胃经值日。逐日按时
- 开穴：戊午时胃经井穴厉兑；庚申时大肠经荥穴二间；
- 壬戌时膀胱经输穴束骨，返本胃经原穴冲阳；甲子时胆
- 经经穴阳辅；丙寅时小肠经合穴小海；戊辰时三焦经经
- 穴支沟。时辰按北京时间。传统推算供参考，不替代就
- 医。
+DESCRIPTION:戊戌日，胃经值日\n逐日按时开穴（北京时间）
+ ：\n戊午时：胃经井穴厉兑\n庚申时：大肠经荥穴二间\n
+ 壬戌时：膀胱经输穴束骨，返本胃经原穴冲阳\n甲子时
+ ：胆经经穴阳辅\n丙寅时：小肠经合穴小海\n戊辰时：三
+ 焦经经穴支沟\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-15b9ec3e3bc36642@muse
+UID:acu-cca337ed7d35be9b@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
+DTSTART;VALUE=DATE:20231207
+DTEND;VALUE=DATE:20231208
 SUMMARY:己亥日·脾经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：己亥日，脾经值日。逐日按时
- 开穴：己巳时脾经井穴隐白；辛未时肺经荥穴鱼际；癸
- 酉时肾经输穴太溪，返本脾经原穴太白；乙亥时肝经经
- 穴中封；丁丑时心经合穴少海；己卯时心包经经穴间使
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:己亥日，脾经值日\n逐日按时开穴（北京时间）
+ ：\n己巳时：脾经井穴隐白\n辛未时：肺经荥穴鱼际\n癸
+ 酉时：肾经输穴太溪，返本脾经原穴太白\n乙亥时：肝
+ 经经穴中封\n丁丑时：心经合穴少海\n己卯时：心包经经
+ 穴间使\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-af0fb16f0ae8bc5b@muse
+UID:acu-939b985435d87fa1@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
+DTSTART;VALUE=DATE:20231208
+DTEND;VALUE=DATE:20231209
 SUMMARY:庚子日·大肠经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：庚子日，大肠经值日。逐日按
- 时开穴：庚辰时大肠经井穴商阳；壬午时膀胱经荥穴通
- 谷；甲申时胆经输穴足临泣，返本大肠经原穴合谷；丙
- 戌时小肠经经穴阳谷；戊子时胃经合穴足三里；庚寅时
- 三焦经合穴天井。时辰按北京时间。传统推算供参考，
- 不替代就医。
+DESCRIPTION:庚子日，大肠经值日\n逐日按时开穴（北京时间
+ ）：\n庚辰时：大肠经井穴商阳\n壬午时：膀胱经荥穴通
+ 谷\n甲申时：胆经输穴足临泣，返本大肠经原穴合谷\n丙
+ 戌时：小肠经经穴阳谷\n戊子时：胃经合穴足三里\n庚寅
+ 时：三焦经合穴天井\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-ec58c698cab9c280@muse
+UID:acu-bbc4116b1c0c9df5@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
+DTSTART;VALUE=DATE:20231209
+DTEND;VALUE=DATE:20231210
 SUMMARY:辛丑日·肺经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：辛丑日，肺经值日。逐日按时
- 开穴：辛卯时肺经井穴少商；癸巳时肾经荥穴然谷；乙
- 未时肝经输穴太冲，返本肺经原穴太渊；丁酉时心经经
- 穴灵道；己亥时脾经合穴阴陵泉；辛丑时心包经合穴曲
- 泽。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:辛丑日，肺经值日\n逐日按时开穴（北京时间）
+ ：\n辛卯时：肺经井穴少商\n癸巳时：肾经荥穴然谷\n乙
+ 未时：肝经输穴太冲，返本肺经原穴太渊\n丁酉时：心
+ 经经穴灵道\n己亥时：脾经合穴阴陵泉\n辛丑时：心包经
+ 合穴曲泽\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-9982f2dd60e78477@muse
+UID:acu-5acf95bc0f8a6737@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
 SUMMARY:壬寅日·膀胱经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：壬寅日，膀胱经值日。逐日按
- 时开穴：壬寅时膀胱经井穴至阴；甲辰时胆经荥穴侠溪
- ；丙午时小肠经输穴后溪，返本膀胱经原穴京骨；戊申
- 时胃经经穴解溪；庚戌时大肠经合穴曲池；壬子时三焦
- 经井穴关冲。时辰按北京时间。传统推算供参考，不替
- 代就医。
+DESCRIPTION:壬寅日，膀胱经值日\n逐日按时开穴（北京时间
+ ）：\n壬寅时：膀胱经井穴至阴\n甲辰时：胆经荥穴侠溪
+ \n丙午时：小肠经输穴后溪，返本膀胱经原穴京骨\n戊申
+ 时：胃经经穴解溪\n庚戌时：大肠经合穴曲池\n壬子时：
+ 三焦经井穴关冲\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-fd0f6baf33ca45d9@muse
+UID:acu-abeaa1c3a990f40d@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
+DTSTART;VALUE=DATE:20231211
+DTEND;VALUE=DATE:20231212
 SUMMARY:癸卯日·肾经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：癸卯日，肾经值日。逐日按时
- 开穴：癸亥时肾经井穴涌泉；乙丑时肝经荥穴行间；丁
- 卯时心经输穴神门，返本肾经原穴太溪；己巳时脾经经
- 穴商丘；辛未时肺经合穴尺泽；癸酉时心包经荥穴中冲
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:癸卯日，肾经值日\n逐日按时开穴（北京时间）
+ ：\n癸亥时：肾经井穴涌泉\n乙丑时：肝经荥穴行间\n丁
+ 卯时：心经输穴神门，返本肾经原穴太溪\n己巳时：脾
+ 经经穴商丘\n辛未时：肺经合穴尺泽\n癸酉时：心包经荥
+ 穴中冲\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-5749438ea9816313@muse
+UID:acu-8c3d75a68f0e01a1@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270126
+DTSTART;VALUE=DATE:20231212
+DTEND;VALUE=DATE:20231213
 SUMMARY:甲辰日·胆经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：甲辰日，胆经值日。逐日按时
- 开穴：甲戌时胆经井穴足窍阴；丙子时小肠经荥穴前谷
- ；戊寅时胃经输穴陷谷，返本胆经原穴丘墟；庚辰时大
- 肠经经穴阳溪；壬午时膀胱经合穴委中；甲申时三焦经
- 荥穴液门。时辰按北京时间。传统推算供参考，不替代
- 就医。
+DESCRIPTION:甲辰日，胆经值日\n逐日按时开穴（北京时间）
+ ：\n甲戌时：胆经井穴足窍阴\n丙子时：小肠经荥穴前谷
+ \n戊寅时：胃经输穴陷谷，返本胆经原穴丘墟\n庚辰时：
+ 大肠经经穴阳溪\n壬午时：膀胱经合穴委中\n甲申时：三
+ 焦经荥穴液门\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-666a019c44a4286e@muse
+UID:acu-d83f2d8274d02eae@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
+DTSTART;VALUE=DATE:20231213
+DTEND;VALUE=DATE:20231214
 SUMMARY:乙巳日·肝经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：乙巳日，肝经值日。逐日按时
- 开穴：乙酉时肝经井穴大敦；丁亥时心经荥穴少府；己
- 丑时脾经输穴太白，返本肝经原穴太冲；辛卯时肺经经
- 穴经渠；癸巳时肾经合穴阴谷；乙未时心包经荥穴劳宫
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:乙巳日，肝经值日\n逐日按时开穴（北京时间）
+ ：\n乙酉时：肝经井穴大敦\n丁亥时：心经荥穴少府\n己
+ 丑时：脾经输穴太白，返本肝经原穴太冲\n辛卯时：肺
+ 经经穴经渠\n癸巳时：肾经合穴阴谷\n乙未时：心包经荥
+ 穴劳宫\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-6d4232e52b8dd36a@muse
+UID:acu-7d5d64269de56878@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
+DTSTART;VALUE=DATE:20231214
+DTEND;VALUE=DATE:20231215
 SUMMARY:丙午日·小肠经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：丙午日，小肠经值日。逐日按
- 时开穴：丙申时小肠经井穴少泽；戊戌时胃经荥穴内庭
- ；庚子时大肠经输穴三间，返本小肠经原穴腕骨；壬寅
- 时膀胱经经穴昆仑；甲辰时胆经合穴阳陵泉；丙午时三
- 焦经输穴中渚。时辰按北京时间。传统推算供参考，不
- 替代就医。
+DESCRIPTION:丙午日，小肠经值日\n逐日按时开穴（北京时间
+ ）：\n丙申时：小肠经井穴少泽\n戊戌时：胃经荥穴内庭
+ \n庚子时：大肠经输穴三间，返本小肠经原穴腕骨\n壬寅
+ 时：膀胱经经穴昆仑\n甲辰时：胆经合穴阳陵泉\n丙午时
+ ：三焦经输穴中渚\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-e3fe3b3195d73098@muse
+UID:acu-6ded6e97b5633772@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
+DTSTART;VALUE=DATE:20231215
+DTEND;VALUE=DATE:20231216
 SUMMARY:丁未日·心经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：丁未日，心经值日。逐日按时
- 开穴：丁未时心经井穴少冲；己酉时脾经荥穴大都；辛
- 亥时肺经输穴太渊，返本心经原穴神门；癸丑时肾经经
- 穴复溜；乙卯时肝经合穴曲泉；丁巳时心包经输穴大陵
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:丁未日，心经值日\n逐日按时开穴（北京时间）
+ ：\n丁未时：心经井穴少冲\n己酉时：脾经荥穴大都\n辛
+ 亥时：肺经输穴太渊，返本心经原穴神门\n癸丑时：肾
+ 经经穴复溜\n乙卯时：肝经合穴曲泉\n丁巳时：心包经输
+ 穴大陵\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-26cb6cd354a21381@muse
+UID:acu-55c4e0ce09f18de1@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
+DTSTART;VALUE=DATE:20231216
+DTEND;VALUE=DATE:20231217
 SUMMARY:戊申日·胃经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：戊申日，胃经值日。逐日按时
- 开穴：戊午时胃经井穴厉兑；庚申时大肠经荥穴二间；
- 壬戌时膀胱经输穴束骨，返本胃经原穴冲阳；甲子时胆
- 经经穴阳辅；丙寅时小肠经合穴小海；戊辰时三焦经经
- 穴支沟。时辰按北京时间。传统推算供参考，不替代就
- 医。
+DESCRIPTION:戊申日，胃经值日\n逐日按时开穴（北京时间）
+ ：\n戊午时：胃经井穴厉兑\n庚申时：大肠经荥穴二间\n
+ 壬戌时：膀胱经输穴束骨，返本胃经原穴冲阳\n甲子时
+ ：胆经经穴阳辅\n丙寅时：小肠经合穴小海\n戊辰时：三
+ 焦经经穴支沟\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-494d820aaf2b0cbf@muse
+UID:acu-ea0cdb92adc803d2@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
+DTSTART;VALUE=DATE:20231217
+DTEND;VALUE=DATE:20231218
 SUMMARY:己酉日·脾经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：己酉日，脾经值日。逐日按时
- 开穴：己巳时脾经井穴隐白；辛未时肺经荥穴鱼际；癸
- 酉时肾经输穴太溪，返本脾经原穴太白；乙亥时肝经经
- 穴中封；丁丑时心经合穴少海；己卯时心包经经穴间使
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:己酉日，脾经值日\n逐日按时开穴（北京时间）
+ ：\n己巳时：脾经井穴隐白\n辛未时：肺经荥穴鱼际\n癸
+ 酉时：肾经输穴太溪，返本脾经原穴太白\n乙亥时：肝
+ 经经穴中封\n丁丑时：心经合穴少海\n己卯时：心包经经
+ 穴间使\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-dd7f7fe4b3d1d537@muse
+UID:acu-a2cf13ab63d3a863@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
+DTSTART;VALUE=DATE:20231218
+DTEND;VALUE=DATE:20231219
 SUMMARY:庚戌日·大肠经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：庚戌日，大肠经值日。逐日按
- 时开穴：庚辰时大肠经井穴商阳；壬午时膀胱经荥穴通
- 谷；甲申时胆经输穴足临泣，返本大肠经原穴合谷；丙
- 戌时小肠经经穴阳谷；戊子时胃经合穴足三里；庚寅时
- 三焦经合穴天井。时辰按北京时间。传统推算供参考，
- 不替代就医。
+DESCRIPTION:庚戌日，大肠经值日\n逐日按时开穴（北京时间
+ ）：\n庚辰时：大肠经井穴商阳\n壬午时：膀胱经荥穴通
+ 谷\n甲申时：胆经输穴足临泣，返本大肠经原穴合谷\n丙
+ 戌时：小肠经经穴阳谷\n戊子时：胃经合穴足三里\n庚寅
+ 时：三焦经合穴天井\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-13022548840982c2@muse
+UID:acu-ee13c4b83fafd764@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
+DTSTART;VALUE=DATE:20231219
+DTEND;VALUE=DATE:20231220
 SUMMARY:辛亥日·肺经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：辛亥日，肺经值日。逐日按时
- 开穴：辛卯时肺经井穴少商；癸巳时肾经荥穴然谷；乙
- 未时肝经输穴太冲，返本肺经原穴太渊；丁酉时心经经
- 穴灵道；己亥时脾经合穴阴陵泉；辛丑时心包经合穴曲
- 泽。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:辛亥日，肺经值日\n逐日按时开穴（北京时间）
+ ：\n辛卯时：肺经井穴少商\n癸巳时：肾经荥穴然谷\n乙
+ 未时：肝经输穴太冲，返本肺经原穴太渊\n丁酉时：心
+ 经经穴灵道\n己亥时：脾经合穴阴陵泉\n辛丑时：心包经
+ 合穴曲泽\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-796757795958ec93@muse
+UID:acu-0b3a816483bd6ac5@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270202
-DTEND;VALUE=DATE:20270203
+DTSTART;VALUE=DATE:20231220
+DTEND;VALUE=DATE:20231221
 SUMMARY:壬子日·膀胱经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：壬子日，膀胱经值日。逐日按
- 时开穴：壬寅时膀胱经井穴至阴；甲辰时胆经荥穴侠溪
- ；丙午时小肠经输穴后溪，返本膀胱经原穴京骨；戊申
- 时胃经经穴解溪；庚戌时大肠经合穴曲池；壬子时三焦
- 经井穴关冲。时辰按北京时间。传统推算供参考，不替
- 代就医。
+DESCRIPTION:壬子日，膀胱经值日\n逐日按时开穴（北京时间
+ ）：\n壬寅时：膀胱经井穴至阴\n甲辰时：胆经荥穴侠溪
+ \n丙午时：小肠经输穴后溪，返本膀胱经原穴京骨\n戊申
+ 时：胃经经穴解溪\n庚戌时：大肠经合穴曲池\n壬子时：
+ 三焦经井穴关冲\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-113f4fca8c63ab16@muse
+UID:acu-c27e94d575014622@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
+DTSTART;VALUE=DATE:20231221
+DTEND;VALUE=DATE:20231222
 SUMMARY:癸丑日·肾经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：癸丑日，肾经值日。逐日按时
- 开穴：癸亥时肾经井穴涌泉；乙丑时肝经荥穴行间；丁
- 卯时心经输穴神门，返本肾经原穴太溪；己巳时脾经经
- 穴商丘；辛未时肺经合穴尺泽；癸酉时心包经荥穴中冲
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:癸丑日，肾经值日\n逐日按时开穴（北京时间）
+ ：\n癸亥时：肾经井穴涌泉\n乙丑时：肝经荥穴行间\n丁
+ 卯时：心经输穴神门，返本肾经原穴太溪\n己巳时：脾
+ 经经穴商丘\n辛未时：肺经合穴尺泽\n癸酉时：心包经荥
+ 穴中冲\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-a1980925deebde4c@muse
+UID:acu-e7fae78fdaaf99e2@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
+DTSTART;VALUE=DATE:20231222
+DTEND;VALUE=DATE:20231223
 SUMMARY:甲寅日·胆经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：甲寅日，胆经值日。逐日按时
- 开穴：甲戌时胆经井穴足窍阴；丙子时小肠经荥穴前谷
- ；戊寅时胃经输穴陷谷，返本胆经原穴丘墟；庚辰时大
- 肠经经穴阳溪；壬午时膀胱经合穴委中；甲申时三焦经
- 荥穴液门。时辰按北京时间。传统推算供参考，不替代
- 就医。
+DESCRIPTION:甲寅日，胆经值日\n逐日按时开穴（北京时间）
+ ：\n甲戌时：胆经井穴足窍阴\n丙子时：小肠经荥穴前谷
+ \n戊寅时：胃经输穴陷谷，返本胆经原穴丘墟\n庚辰时：
+ 大肠经经穴阳溪\n壬午时：膀胱经合穴委中\n甲申时：三
+ 焦经荥穴液门\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-43bfcd20278595ba@muse
+UID:acu-3deff33f5afacd55@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
+DTSTART;VALUE=DATE:20231223
+DTEND;VALUE=DATE:20231224
 SUMMARY:乙卯日·肝经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：乙卯日，肝经值日。逐日按时
- 开穴：乙酉时肝经井穴大敦；丁亥时心经荥穴少府；己
- 丑时脾经输穴太白，返本肝经原穴太冲；辛卯时肺经经
- 穴经渠；癸巳时肾经合穴阴谷；乙未时心包经荥穴劳宫
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:乙卯日，肝经值日\n逐日按时开穴（北京时间）
+ ：\n乙酉时：肝经井穴大敦\n丁亥时：心经荥穴少府\n己
+ 丑时：脾经输穴太白，返本肝经原穴太冲\n辛卯时：肺
+ 经经穴经渠\n癸巳时：肾经合穴阴谷\n乙未时：心包经荥
+ 穴劳宫\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-3e3f237e191eff5b@muse
+UID:acu-902a5ffa08d0b729@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
+DTSTART;VALUE=DATE:20231224
+DTEND;VALUE=DATE:20231225
 SUMMARY:丙辰日·小肠经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：丙辰日，小肠经值日。逐日按
- 时开穴：丙申时小肠经井穴少泽；戊戌时胃经荥穴内庭
- ；庚子时大肠经输穴三间，返本小肠经原穴腕骨；壬寅
- 时膀胱经经穴昆仑；甲辰时胆经合穴阳陵泉；丙午时三
- 焦经输穴中渚。时辰按北京时间。传统推算供参考，不
- 替代就医。
+DESCRIPTION:丙辰日，小肠经值日\n逐日按时开穴（北京时间
+ ）：\n丙申时：小肠经井穴少泽\n戊戌时：胃经荥穴内庭
+ \n庚子时：大肠经输穴三间，返本小肠经原穴腕骨\n壬寅
+ 时：膀胱经经穴昆仑\n甲辰时：胆经合穴阳陵泉\n丙午时
+ ：三焦经输穴中渚\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-f28df80445f70c3b@muse
+UID:acu-561c52f4b9b80513@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270207
-DTEND;VALUE=DATE:20270208
+DTSTART;VALUE=DATE:20231225
+DTEND;VALUE=DATE:20231226
 SUMMARY:丁巳日·心经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：丁巳日，心经值日。逐日按时
- 开穴：丁未时心经井穴少冲；己酉时脾经荥穴大都；辛
- 亥时肺经输穴太渊，返本心经原穴神门；癸丑时肾经经
- 穴复溜；乙卯时肝经合穴曲泉；丁巳时心包经输穴大陵
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:丁巳日，心经值日\n逐日按时开穴（北京时间）
+ ：\n丁未时：心经井穴少冲\n己酉时：脾经荥穴大都\n辛
+ 亥时：肺经输穴太渊，返本心经原穴神门\n癸丑时：肾
+ 经经穴复溜\n乙卯时：肝经合穴曲泉\n丁巳时：心包经输
+ 穴大陵\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-e2ab57b0a55d8721@muse
+UID:acu-2b57900eaf79c333@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270209
+DTSTART;VALUE=DATE:20231226
+DTEND;VALUE=DATE:20231227
 SUMMARY:戊午日·胃经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：戊午日，胃经值日。逐日按时
- 开穴：戊午时胃经井穴厉兑；庚申时大肠经荥穴二间；
- 壬戌时膀胱经输穴束骨，返本胃经原穴冲阳；甲子时胆
- 经经穴阳辅；丙寅时小肠经合穴小海；戊辰时三焦经经
- 穴支沟。时辰按北京时间。传统推算供参考，不替代就
- 医。
+DESCRIPTION:戊午日，胃经值日\n逐日按时开穴（北京时间）
+ ：\n戊午时：胃经井穴厉兑\n庚申时：大肠经荥穴二间\n
+ 壬戌时：膀胱经输穴束骨，返本胃经原穴冲阳\n甲子时
+ ：胆经经穴阳辅\n丙寅时：小肠经合穴小海\n戊辰时：三
+ 焦经经穴支沟\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-557dfc98c6fb1ada@muse
+UID:acu-bc5df3537f7407fb@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270210
+DTSTART;VALUE=DATE:20231227
+DTEND;VALUE=DATE:20231228
 SUMMARY:己未日·脾经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：己未日，脾经值日。逐日按时
- 开穴：己巳时脾经井穴隐白；辛未时肺经荥穴鱼际；癸
- 酉时肾经输穴太溪，返本脾经原穴太白；乙亥时肝经经
- 穴中封；丁丑时心经合穴少海；己卯时心包经经穴间使
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:己未日，脾经值日\n逐日按时开穴（北京时间）
+ ：\n己巳时：脾经井穴隐白\n辛未时：肺经荥穴鱼际\n癸
+ 酉时：肾经输穴太溪，返本脾经原穴太白\n乙亥时：肝
+ 经经穴中封\n丁丑时：心经合穴少海\n己卯时：心包经经
+ 穴间使\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-dac76275df5fc50d@muse
+UID:acu-c15b4ec672346fbc@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
+DTSTART;VALUE=DATE:20231228
+DTEND;VALUE=DATE:20231229
 SUMMARY:庚申日·大肠经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：庚申日，大肠经值日。逐日按
- 时开穴：庚辰时大肠经井穴商阳；壬午时膀胱经荥穴通
- 谷；甲申时胆经输穴足临泣，返本大肠经原穴合谷；丙
- 戌时小肠经经穴阳谷；戊子时胃经合穴足三里；庚寅时
- 三焦经合穴天井。时辰按北京时间。传统推算供参考，
- 不替代就医。
+DESCRIPTION:庚申日，大肠经值日\n逐日按时开穴（北京时间
+ ）：\n庚辰时：大肠经井穴商阳\n壬午时：膀胱经荥穴通
+ 谷\n甲申时：胆经输穴足临泣，返本大肠经原穴合谷\n丙
+ 戌时：小肠经经穴阳谷\n戊子时：胃经合穴足三里\n庚寅
+ 时：三焦经合穴天井\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-75a7f2cdcd1b137a@muse
+UID:acu-3f5c96d19320f505@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
+DTSTART;VALUE=DATE:20231229
+DTEND;VALUE=DATE:20231230
 SUMMARY:辛酉日·肺经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：辛酉日，肺经值日。逐日按时
- 开穴：辛卯时肺经井穴少商；癸巳时肾经荥穴然谷；乙
- 未时肝经输穴太冲，返本肺经原穴太渊；丁酉时心经经
- 穴灵道；己亥时脾经合穴阴陵泉；辛丑时心包经合穴曲
- 泽。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:辛酉日，肺经值日\n逐日按时开穴（北京时间）
+ ：\n辛卯时：肺经井穴少商\n癸巳时：肾经荥穴然谷\n乙
+ 未时：肝经输穴太冲，返本肺经原穴太渊\n丁酉时：心
+ 经经穴灵道\n己亥时：脾经合穴阴陵泉\n辛丑时：心包经
+ 合穴曲泽\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-eac5ae3c8e8e909e@muse
+UID:acu-518efaeb2bf0dcf4@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
+DTSTART;VALUE=DATE:20231230
+DTEND;VALUE=DATE:20231231
 SUMMARY:壬戌日·膀胱经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：壬戌日，膀胱经值日。逐日按
- 时开穴：壬寅时膀胱经井穴至阴；甲辰时胆经荥穴侠溪
- ；丙午时小肠经输穴后溪，返本膀胱经原穴京骨；戊申
- 时胃经经穴解溪；庚戌时大肠经合穴曲池；壬子时三焦
- 经井穴关冲。时辰按北京时间。传统推算供参考，不替
- 代就医。
+DESCRIPTION:壬戌日，膀胱经值日\n逐日按时开穴（北京时间
+ ）：\n壬寅时：膀胱经井穴至阴\n甲辰时：胆经荥穴侠溪
+ \n丙午时：小肠经输穴后溪，返本膀胱经原穴京骨\n戊申
+ 时：胃经经穴解溪\n庚戌时：大肠经合穴曲池\n壬子时：
+ 三焦经井穴关冲\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-c3f727b06cd00a9e@muse
+UID:acu-dd9be038f28aaf05@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
+DTSTART;VALUE=DATE:20231231
+DTEND;VALUE=DATE:20240101
 SUMMARY:癸亥日·肾经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：癸亥日，肾经值日。逐日按时
- 开穴：癸亥时肾经井穴涌泉；乙丑时肝经荥穴行间；丁
- 卯时心经输穴神门，返本肾经原穴太溪；己巳时脾经经
- 穴商丘；辛未时肺经合穴尺泽；癸酉时心包经荥穴中冲
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:癸亥日，肾经值日\n逐日按时开穴（北京时间）
+ ：\n癸亥时：肾经井穴涌泉\n乙丑时：肝经荥穴行间\n丁
+ 卯时：心经输穴神门，返本肾经原穴太溪\n己巳时：脾
+ 经经穴商丘\n辛未时：肺经合穴尺泽\n癸酉时：心包经荥
+ 穴中冲\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-9ec4ce8989c7a505@muse
+UID:acu-87af6fead6e9e067@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
+DTSTART;VALUE=DATE:20240101
+DTEND;VALUE=DATE:20240102
 SUMMARY:甲子日·胆经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：甲子日，胆经值日。逐日按时
- 开穴：甲戌时胆经井穴足窍阴；丙子时小肠经荥穴前谷
- ；戊寅时胃经输穴陷谷，返本胆经原穴丘墟；庚辰时大
- 肠经经穴阳溪；壬午时膀胱经合穴委中；甲申时三焦经
- 荥穴液门。时辰按北京时间。传统推算供参考，不替代
- 就医。
+DESCRIPTION:甲子日，胆经值日\n逐日按时开穴（北京时间）
+ ：\n甲戌时：胆经井穴足窍阴\n丙子时：小肠经荥穴前谷
+ \n戊寅时：胃经输穴陷谷，返本胆经原穴丘墟\n庚辰时：
+ 大肠经经穴阳溪\n壬午时：膀胱经合穴委中\n甲申时：三
+ 焦经荥穴液门\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-3d7a099035bb5f00@muse
+UID:acu-405ff230b39b4357@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270215
-DTEND;VALUE=DATE:20270216
+DTSTART;VALUE=DATE:20240102
+DTEND;VALUE=DATE:20240103
 SUMMARY:乙丑日·肝经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：乙丑日，肝经值日。逐日按时
- 开穴：乙酉时肝经井穴大敦；丁亥时心经荥穴少府；己
- 丑时脾经输穴太白，返本肝经原穴太冲；辛卯时肺经经
- 穴经渠；癸巳时肾经合穴阴谷；乙未时心包经荥穴劳宫
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:乙丑日，肝经值日\n逐日按时开穴（北京时间）
+ ：\n乙酉时：肝经井穴大敦\n丁亥时：心经荥穴少府\n己
+ 丑时：脾经输穴太白，返本肝经原穴太冲\n辛卯时：肺
+ 经经穴经渠\n癸巳时：肾经合穴阴谷\n乙未时：心包经荥
+ 穴劳宫\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-a2e8209052e9c2a2@muse
+UID:acu-e7b8183b1788d365@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270216
-DTEND;VALUE=DATE:20270217
+DTSTART;VALUE=DATE:20240103
+DTEND;VALUE=DATE:20240104
 SUMMARY:丙寅日·小肠经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：丙寅日，小肠经值日。逐日按
- 时开穴：丙申时小肠经井穴少泽；戊戌时胃经荥穴内庭
- ；庚子时大肠经输穴三间，返本小肠经原穴腕骨；壬寅
- 时膀胱经经穴昆仑；甲辰时胆经合穴阳陵泉；丙午时三
- 焦经输穴中渚。时辰按北京时间。传统推算供参考，不
- 替代就医。
+DESCRIPTION:丙寅日，小肠经值日\n逐日按时开穴（北京时间
+ ）：\n丙申时：小肠经井穴少泽\n戊戌时：胃经荥穴内庭
+ \n庚子时：大肠经输穴三间，返本小肠经原穴腕骨\n壬寅
+ 时：膀胱经经穴昆仑\n甲辰时：胆经合穴阳陵泉\n丙午时
+ ：三焦经输穴中渚\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-83273946919fe562@muse
+UID:acu-5cd460294cdc02c0@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270217
-DTEND;VALUE=DATE:20270218
+DTSTART;VALUE=DATE:20240104
+DTEND;VALUE=DATE:20240105
 SUMMARY:丁卯日·心经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：丁卯日，心经值日。逐日按时
- 开穴：丁未时心经井穴少冲；己酉时脾经荥穴大都；辛
- 亥时肺经输穴太渊，返本心经原穴神门；癸丑时肾经经
- 穴复溜；乙卯时肝经合穴曲泉；丁巳时心包经输穴大陵
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:丁卯日，心经值日\n逐日按时开穴（北京时间）
+ ：\n丁未时：心经井穴少冲\n己酉时：脾经荥穴大都\n辛
+ 亥时：肺经输穴太渊，返本心经原穴神门\n癸丑时：肾
+ 经经穴复溜\n乙卯时：肝经合穴曲泉\n丁巳时：心包经输
+ 穴大陵\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-64f1d559ebe8a715@muse
+UID:acu-d481646abb3950fb@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270219
+DTSTART;VALUE=DATE:20240105
+DTEND;VALUE=DATE:20240106
 SUMMARY:戊辰日·胃经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：戊辰日，胃经值日。逐日按时
- 开穴：戊午时胃经井穴厉兑；庚申时大肠经荥穴二间；
- 壬戌时膀胱经输穴束骨，返本胃经原穴冲阳；甲子时胆
- 经经穴阳辅；丙寅时小肠经合穴小海；戊辰时三焦经经
- 穴支沟。时辰按北京时间。传统推算供参考，不替代就
- 医。
+DESCRIPTION:戊辰日，胃经值日\n逐日按时开穴（北京时间）
+ ：\n戊午时：胃经井穴厉兑\n庚申时：大肠经荥穴二间\n
+ 壬戌时：膀胱经输穴束骨，返本胃经原穴冲阳\n甲子时
+ ：胆经经穴阳辅\n丙寅时：小肠经合穴小海\n戊辰时：三
+ 焦经经穴支沟\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-263f274c20d2d064@muse
+UID:acu-78992793f06e1687@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270220
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
 SUMMARY:己巳日·脾经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：己巳日，脾经值日。逐日按时
- 开穴：己巳时脾经井穴隐白；辛未时肺经荥穴鱼际；癸
- 酉时肾经输穴太溪，返本脾经原穴太白；乙亥时肝经经
- 穴中封；丁丑时心经合穴少海；己卯时心包经经穴间使
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:己巳日，脾经值日\n逐日按时开穴（北京时间）
+ ：\n己巳时：脾经井穴隐白\n辛未时：肺经荥穴鱼际\n癸
+ 酉时：肾经输穴太溪，返本脾经原穴太白\n乙亥时：肝
+ 经经穴中封\n丁丑时：心经合穴少海\n己卯时：心包经经
+ 穴间使\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-379c4c7fb985d625@muse
+UID:acu-7ae7cf78d6e92a21@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
+DTSTART;VALUE=DATE:20240107
+DTEND;VALUE=DATE:20240108
 SUMMARY:庚午日·大肠经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：庚午日，大肠经值日。逐日按
- 时开穴：庚辰时大肠经井穴商阳；壬午时膀胱经荥穴通
- 谷；甲申时胆经输穴足临泣，返本大肠经原穴合谷；丙
- 戌时小肠经经穴阳谷；戊子时胃经合穴足三里；庚寅时
- 三焦经合穴天井。时辰按北京时间。传统推算供参考，
- 不替代就医。
+DESCRIPTION:庚午日，大肠经值日\n逐日按时开穴（北京时间
+ ）：\n庚辰时：大肠经井穴商阳\n壬午时：膀胱经荥穴通
+ 谷\n甲申时：胆经输穴足临泣，返本大肠经原穴合谷\n丙
+ 戌时：小肠经经穴阳谷\n戊子时：胃经合穴足三里\n庚寅
+ 时：三焦经合穴天井\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-8ffa9a82d2fdde86@muse
+UID:acu-4721232bec9aff1c@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
+DTSTART;VALUE=DATE:20240108
+DTEND;VALUE=DATE:20240109
 SUMMARY:辛未日·肺经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：辛未日，肺经值日。逐日按时
- 开穴：辛卯时肺经井穴少商；癸巳时肾经荥穴然谷；乙
- 未时肝经输穴太冲，返本肺经原穴太渊；丁酉时心经经
- 穴灵道；己亥时脾经合穴阴陵泉；辛丑时心包经合穴曲
- 泽。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:辛未日，肺经值日\n逐日按时开穴（北京时间）
+ ：\n辛卯时：肺经井穴少商\n癸巳时：肾经荥穴然谷\n乙
+ 未时：肝经输穴太冲，返本肺经原穴太渊\n丁酉时：心
+ 经经穴灵道\n己亥时：脾经合穴阴陵泉\n辛丑时：心包经
+ 合穴曲泽\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-8d0e2fa21546166e@muse
+UID:acu-b96476be8a58d2fb@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270222
-DTEND;VALUE=DATE:20270223
+DTSTART;VALUE=DATE:20240109
+DTEND;VALUE=DATE:20240110
 SUMMARY:壬申日·膀胱经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：壬申日，膀胱经值日。逐日按
- 时开穴：壬寅时膀胱经井穴至阴；甲辰时胆经荥穴侠溪
- ；丙午时小肠经输穴后溪，返本膀胱经原穴京骨；戊申
- 时胃经经穴解溪；庚戌时大肠经合穴曲池；壬子时三焦
- 经井穴关冲。时辰按北京时间。传统推算供参考，不替
- 代就医。
+DESCRIPTION:壬申日，膀胱经值日\n逐日按时开穴（北京时间
+ ）：\n壬寅时：膀胱经井穴至阴\n甲辰时：胆经荥穴侠溪
+ \n丙午时：小肠经输穴后溪，返本膀胱经原穴京骨\n戊申
+ 时：胃经经穴解溪\n庚戌时：大肠经合穴曲池\n壬子时：
+ 三焦经井穴关冲\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-394c499cb34971fb@muse
+UID:acu-08a60430e13edd0f@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
+DTSTART;VALUE=DATE:20240110
+DTEND;VALUE=DATE:20240111
 SUMMARY:癸酉日·肾经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：癸酉日，肾经值日。逐日按时
- 开穴：癸亥时肾经井穴涌泉；乙丑时肝经荥穴行间；丁
- 卯时心经输穴神门，返本肾经原穴太溪；己巳时脾经经
- 穴商丘；辛未时肺经合穴尺泽；癸酉时心包经荥穴中冲
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:癸酉日，肾经值日\n逐日按时开穴（北京时间）
+ ：\n癸亥时：肾经井穴涌泉\n乙丑时：肝经荥穴行间\n丁
+ 卯时：心经输穴神门，返本肾经原穴太溪\n己巳时：脾
+ 经经穴商丘\n辛未时：肺经合穴尺泽\n癸酉时：心包经荥
+ 穴中冲\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-a2baaf9b7209d9d3@muse
+UID:acu-a62e4f595f3f3cd0@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
+DTSTART;VALUE=DATE:20240111
+DTEND;VALUE=DATE:20240112
 SUMMARY:甲戌日·胆经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：甲戌日，胆经值日。逐日按时
- 开穴：甲戌时胆经井穴足窍阴；丙子时小肠经荥穴前谷
- ；戊寅时胃经输穴陷谷，返本胆经原穴丘墟；庚辰时大
- 肠经经穴阳溪；壬午时膀胱经合穴委中；甲申时三焦经
- 荥穴液门。时辰按北京时间。传统推算供参考，不替代
- 就医。
+DESCRIPTION:甲戌日，胆经值日\n逐日按时开穴（北京时间）
+ ：\n甲戌时：胆经井穴足窍阴\n丙子时：小肠经荥穴前谷
+ \n戊寅时：胃经输穴陷谷，返本胆经原穴丘墟\n庚辰时：
+ 大肠经经穴阳溪\n壬午时：膀胱经合穴委中\n甲申时：三
+ 焦经荥穴液门\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-42be4bca9f01aee9@muse
+UID:acu-e90b13832cc1cb4f@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270225
-DTEND;VALUE=DATE:20270226
+DTSTART;VALUE=DATE:20240112
+DTEND;VALUE=DATE:20240113
 SUMMARY:乙亥日·肝经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：乙亥日，肝经值日。逐日按时
- 开穴：乙酉时肝经井穴大敦；丁亥时心经荥穴少府；己
- 丑时脾经输穴太白，返本肝经原穴太冲；辛卯时肺经经
- 穴经渠；癸巳时肾经合穴阴谷；乙未时心包经荥穴劳宫
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:乙亥日，肝经值日\n逐日按时开穴（北京时间）
+ ：\n乙酉时：肝经井穴大敦\n丁亥时：心经荥穴少府\n己
+ 丑时：脾经输穴太白，返本肝经原穴太冲\n辛卯时：肺
+ 经经穴经渠\n癸巳时：肾经合穴阴谷\n乙未时：心包经荥
+ 穴劳宫\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-ae14997a36c51d57@muse
+UID:acu-7195dd0bd10374d0@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270227
+DTSTART;VALUE=DATE:20240113
+DTEND;VALUE=DATE:20240114
 SUMMARY:丙子日·小肠经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：丙子日，小肠经值日。逐日按
- 时开穴：丙申时小肠经井穴少泽；戊戌时胃经荥穴内庭
- ；庚子时大肠经输穴三间，返本小肠经原穴腕骨；壬寅
- 时膀胱经经穴昆仑；甲辰时胆经合穴阳陵泉；丙午时三
- 焦经输穴中渚。时辰按北京时间。传统推算供参考，不
- 替代就医。
+DESCRIPTION:丙子日，小肠经值日\n逐日按时开穴（北京时间
+ ）：\n丙申时：小肠经井穴少泽\n戊戌时：胃经荥穴内庭
+ \n庚子时：大肠经输穴三间，返本小肠经原穴腕骨\n壬寅
+ 时：膀胱经经穴昆仑\n甲辰时：胆经合穴阳陵泉\n丙午时
+ ：三焦经输穴中渚\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-a5fa17deb5a229a6@muse
+UID:acu-ab9973084369c6cb@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
+DTSTART;VALUE=DATE:20240114
+DTEND;VALUE=DATE:20240115
 SUMMARY:丁丑日·心经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：丁丑日，心经值日。逐日按时
- 开穴：丁未时心经井穴少冲；己酉时脾经荥穴大都；辛
- 亥时肺经输穴太渊，返本心经原穴神门；癸丑时肾经经
- 穴复溜；乙卯时肝经合穴曲泉；丁巳时心包经输穴大陵
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:丁丑日，心经值日\n逐日按时开穴（北京时间）
+ ：\n丁未时：心经井穴少冲\n己酉时：脾经荥穴大都\n辛
+ 亥时：肺经输穴太渊，返本心经原穴神门\n癸丑时：肾
+ 经经穴复溜\n乙卯时：肝经合穴曲泉\n丁巳时：心包经输
+ 穴大陵\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-bcea50dd303b5cec@muse
+UID:acu-45e6c0d822e3cd35@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
+DTSTART;VALUE=DATE:20240115
+DTEND;VALUE=DATE:20240116
 SUMMARY:戊寅日·胃经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：戊寅日，胃经值日。逐日按时
- 开穴：戊午时胃经井穴厉兑；庚申时大肠经荥穴二间；
- 壬戌时膀胱经输穴束骨，返本胃经原穴冲阳；甲子时胆
- 经经穴阳辅；丙寅时小肠经合穴小海；戊辰时三焦经经
- 穴支沟。时辰按北京时间。传统推算供参考，不替代就
- 医。
+DESCRIPTION:戊寅日，胃经值日\n逐日按时开穴（北京时间）
+ ：\n戊午时：胃经井穴厉兑\n庚申时：大肠经荥穴二间\n
+ 壬戌时：膀胱经输穴束骨，返本胃经原穴冲阳\n甲子时
+ ：胆经经穴阳辅\n丙寅时：小肠经合穴小海\n戊辰时：三
+ 焦经经穴支沟\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:acu-d7e9b1839b25e8a6@muse
+UID:acu-30613854100a9583@muse
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
+DTSTART;VALUE=DATE:20240116
+DTEND;VALUE=DATE:20240117
 SUMMARY:己卯日·脾经值日
 CATEGORIES:子午流注纳甲法
-DESCRIPTION:子午流注纳甲法：己卯日，脾经值日。逐日按时
- 开穴：己巳时脾经井穴隐白；辛未时肺经荥穴鱼际；癸
- 酉时肾经输穴太溪，返本脾经原穴太白；乙亥时肝经经
- 穴中封；丁丑时心经合穴少海；己卯时心包经经穴间使
- 。时辰按北京时间。传统推算供参考，不替代就医。
+DESCRIPTION:己卯日，脾经值日\n逐日按时开穴（北京时间）
+ ：\n己巳时：脾经井穴隐白\n辛未时：肺经荥穴鱼际\n癸
+ 酉时：肾经输穴太溪，返本脾经原穴太白\n乙亥时：肝
+ 经经穴中封\n丁丑时：心经合穴少海\n己卯时：心包经经
+ 穴间使\n传统推算供参考，不替代就医。
 RRULE:FREQ=DAILY;INTERVAL=60;UNTIL=21771231
 TRANSP:TRANSPARENT
 END:VEVENT
