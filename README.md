@@ -1,31 +1,44 @@
-# 中国传统节日 · 二十四节气 · 数九三伏（订阅日历）
+# 中国节日 · 节气 · 数九（订阅日历）
 
-2027–2046 年，共 1040 条全天日程，无提醒。订阅后自动同步更新，不想要了取消订阅即可一键清除。
+中国特色综合节日日历，2027–2046 年，全天日程、无提醒。订阅后自动同步更新，不想要了取消订阅即可一键清除。
 
-## 内容
+## 两个版本
 
-- **中国传统节日**：腊八、小年（祭灶，农历腊月廿四；部分地区腊月廿三）、除夕、春节、人日、元宵、龙抬头、寒食、上巳、端午、七夕、中元、中秋、重阳、寒衣、下元
-- **二十四节气**：附交节时刻
-- **数九与三伏**：一九至九九、初伏/中伏/末伏的首日
+### 综合版（推荐，要全的选这个）
 
-## 订阅（iPhone / iPad / Mac）
+3867 条，包含：
 
-点开下面的链接，系统会弹出订阅确认：
+- **中国传统节日**：腊八、**北方小年（腊月廿三）**、**南方小年（腊月廿四）**、除夕、春节、人日、元宵、龙抬头、寒食、上巳、端午、七夕、中元、中秋、重阳、寒衣、下元
+- **民俗节日**：尾牙、接神、谷日、顺星、天穿、填仓、中和、春社/秋社、分龙、会龙、天贶、观莲、五谷母、财神、地藏、天灸、十成等
+- **二十四节气**（附交节时刻）+ **七十二候**物候
+- **数九与三伏**：一九至九九、初伏/中伏/末伏首日
+- **中国公历节日**：元旦、妇女节、植树节、劳动节、青年节、母亲节、儿童节、父亲节、建党节、建军节、教师节、国庆节等
+- **中国纪念日**：警察节、航天日、防灾减灾日、旅游日、香港/澳门回归纪念日、航海日、全民健身日、医师节、抗战胜利纪念日、烈士纪念日、农民丰收节、消防日、记者节、国家宪法日、国家公祭日等
+- **法定放假与调休**：含已公布年份的放假（休）与调休上班（班），以国务院公布为准，订阅会自动更新新公布的年份
 
-- 订阅链接：webcal://cdn.jsdelivr.net/gh/muse-noonpage/chinese-traditional-calendar@main/calendar.ics
-- 备用链接：webcal://raw.githubusercontent.com/muse-noonpage/chinese-traditional-calendar/main/calendar.ics
+订阅链接（点开直接订阅）：
 
-如果点开没有反应，手动订阅：日历 App →「日历」→ 添加日历 → 添加订阅日历，把上面链接粘贴进去（webcal:// 可换成 https://），账户选 iCloud。
+- webcal://cdn.jsdelivr.net/gh/muse-noonpage/chinese-traditional-calendar@main/calendar.ics
+- 备用：webcal://raw.githubusercontent.com/muse-noonpage/chinese-traditional-calendar/main/calendar.ics
 
-## 其他日历
+### 精选版（只要传统节日+节气+数九）
 
-- Google 日历：设置 → 添加日历 → 通过网址，粘贴 https 版链接
-- Outlook：添加日历 → 从 Internet 订阅，粘贴 https 版链接
-- 也可以直接下载 calendar.ics 文件手动导入（导入前建议先新建一个专用日历，方便以后整体删除）
+1060 条：传统节日（含南北方小年）、二十四节气、数九与三伏。
+
+- webcal://cdn.jsdelivr.net/gh/muse-noonpage/chinese-traditional-calendar@main/calendar-lite.ics
+- 备用：webcal://raw.githubusercontent.com/muse-noonpage/chinese-traditional-calendar/main/calendar-lite.ics
+
+## 订阅方法
+
+- **iPhone / iPad / Mac**：点开上面的 webcal 链接，系统弹出订阅确认，点订阅即可。没反应的话手动加：日历 App →「日历」→ 添加日历 → 添加订阅日历，粘贴链接（webcal:// 可换成 https://），账户选 iCloud。
+- **Google 日历**：设置 → 添加日历 → 通过网址，粘贴 https 版链接。
+- **Outlook**：添加日历 → 从 Internet 订阅，粘贴 https 版链接。
+- 也可以直接下载 .ics 文件手动导入（导入前建议先新建一个专用日历，方便以后整体删除）。
 
 ## 说明
 
-- 全天日程、默认无提醒，不会打扰
-- 覆盖 2027-01-01 至 2046-12-31
+- 全天日程、默认无提醒，不会打扰；嫌提醒吵可在日历列表点订阅右侧 ⓘ 关闭「日程提醒」
+- 覆盖 2027-01-01 至 2046-12-31；法定放假调休只含已公布年份
+- 每日农历日期建议在系统设置里开启「其他历法 → 农历」显示，不占日程
 - 日期数据基于开源历法库 lunar-javascript 的公开日历数据整理致谢
 - 自由分享使用
