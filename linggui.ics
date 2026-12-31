@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:灵龟八法
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:灵龟八法按时开穴：每个时辰一条，标题为当
- 时所开八脉交会穴。北京时间。传统针灸理论推算，供
- 参考学习，不替代就医。
+X-WR-CALDESC:灵龟八法按时开穴，每时辰一条。北京时间。
+ 传统针灸理论推算，供参考学习，不替代就医。
 REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT
