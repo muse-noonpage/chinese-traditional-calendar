@@ -6,10 +6,10 @@ METHOD:PUBLISH
 X-WR-CALNAME:中国传统节日·习俗
 X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:中国传统节日（含南北方小年）、民俗节日、
- 二十四节气、七十二候、数九三伏、中国公历节日与纪
- 念日；法定放假调休仅含已公布年份。当前覆盖2020-2069
- ，以后滚动切换到下一段，链接不变。每个节日都带介
- 绍。全天日程，无提醒。
+ 二十四节气、七十二候、数九三伏三伏贴三九贴、中国
+ 公历节日与纪念日；法定放假调休仅含已公布年份并自
+ 动更新。当前覆盖2020-2069，以后滚动切换，订阅链接不
+ 变。每个节日都带介绍。全天日程，无提醒。
 REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT

@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:针灸·子午流注
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:子午流注纳甲法逐日按时开穴，60天干支循环。
- 传统针灸理论推算，供参考学习，不替代就医。
+X-WR-CALDESC:子午流注纳甲法逐日按时开穴：60天干支循环重
+ 复至2177年，订阅链接不变。传统针灸理论推算，供参考
+ 学习，不替代就医。
 REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT

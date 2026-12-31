@@ -6,7 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:黄历·宜忌
 X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:老黄历每日建除、黄黑道、宜忌、冲煞、纳音
- 、二十八宿。传统民俗文化参考。
+ 、二十八宿。当前覆盖2027-2031，以后滚动切换，订阅链
+ 接不变。传统民俗文化参考。
 REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT

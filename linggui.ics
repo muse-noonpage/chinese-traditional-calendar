@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:灵龟八法
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:灵龟八法按时开穴，60天干支循环。北京时间。
- 传统针灸理论推算，供参考学习，不替代就医。
+X-WR-CALDESC:灵龟八法按时开穴：60天干支循环重复至2177年
+ ，订阅链接不变。北京时间。传统针灸理论推算，供参
+ 考学习，不替代就医。
 REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT

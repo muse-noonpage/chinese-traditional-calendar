@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:经络·时辰养生
 X-WR-TIMEZONE:Asia/Shanghai
 X-WR-CALDESC:子午流注纳子法十二时辰经络当令，每日重复
- 。传统中医理论，供养生参考，不替代就医。
+ 至2177年。传统中医理论，供养生参考，不替代就医。
 REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT
