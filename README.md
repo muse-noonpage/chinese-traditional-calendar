@@ -7,17 +7,18 @@
 - webcals://muse-noonpage.github.io/chinese-traditional-calendar/calendar-current.ics
 - 手动订阅粘贴 https 版：https://muse-noonpage.github.io/chinese-traditional-calendar/calendar-current.ics
 
-当前覆盖 2020–2069 年综合版（8279 条）。以后会滚动切换到下一段，**链接不变，订阅不用改**，分享时发这个链接最省事。
+当前覆盖 2020–2069 年综合版（8579 条）。以后会滚动切换到下一段，**链接不变，订阅不用改**，分享时发这个链接最省事。
 
 ## 两个版本
 
 ### 综合版（推荐，要全的选这个）
 
-3343 条，包含：
+3463 条，包含：
 
 - **中国传统节日**：腊八、**北方小年（腊月廿三）**、**南方小年（腊月廿四）**、除夕、春节、人日、元宵、龙抬头、寒食、上巳、端午、七夕、中元、中秋、重阳、寒衣、下元
 - **民俗节日**：尾牙、接神、谷日、顺星、天穿、填仓、中和、春社/秋社、分龙、会龙、天贶、观莲、五谷母、财神、地藏、天灸、十成等
 - **二十四节气**（附交节时刻，初候合并在节气备注里）+ **七十二候**物候（二候、三候单独标注）
+- **数九与三伏**：含三伏贴（初伏/中伏/末伏）、三九贴（一九/二九/三九）贴敷时点提示
 - **数九与三伏**：一九至九九、初伏/中伏/末伏首日
 - **中国公历节日**：元旦、妇女节、植树节、劳动节、青年节、母亲节、儿童节、父亲节、建党节、建军节、教师节、国庆节等
 - **中国纪念日**：警察节、航天日、防灾减灾日、旅游日、香港/澳门回归纪念日、航海日、全民健身日、医师节、抗战胜利纪念日、烈士纪念日、农民丰收节、消防日、记者节、国家宪法日、国家公祭日等
@@ -56,16 +57,16 @@
 
 ## 1970–2270 综合版分段订阅（每 50 年一段）
 
-301 年综合版共 49054 条，做成单个文件约 14MB，手机订阅加载会慢，所以按每 50 年分段，每段约 8100–8600 条、约 2MB。**按需订阅一段即可，不要六段全订**（全订等于单个大文件）。日常用订 2020–2069 这一段就够。
+301 年综合版共 50860 条，做成单个文件约 14MB，手机订阅加载会慢，所以按每 50 年分段，每段约 8100–8600 条、约 2MB。**按需订阅一段即可，不要六段全订**（全订等于单个大文件）。日常用订 2020–2069 这一段就够。
 
 | 年份 | 条数 | 订阅链接 |
 | --- | --- | --- |
-| 1970–2019 | 8304 | webcals://muse-noonpage.github.io/chinese-traditional-calendar/calendar-1970-2019.ics |
-| 2020–2069 | 8279 | webcals://muse-noonpage.github.io/chinese-traditional-calendar/calendar-2020-2069.ics |
-| 2070–2119 | 8076 | webcals://muse-noonpage.github.io/chinese-traditional-calendar/calendar-2070-2119.ics |
-| 2120–2169 | 8079 | webcals://muse-noonpage.github.io/chinese-traditional-calendar/calendar-2120-2169.ics |
-| 2170–2219 | 8072 | webcals://muse-noonpage.github.io/chinese-traditional-calendar/calendar-2170-2219.ics |
-| 2220–2270 | 8244 | webcals://muse-noonpage.github.io/chinese-traditional-calendar/calendar-2220-2270.ics |
+| 1970–2019 | 8604 | webcals://muse-noonpage.github.io/chinese-traditional-calendar/calendar-1970-2019.ics |
+| 2020–2069 | 8579 | webcals://muse-noonpage.github.io/chinese-traditional-calendar/calendar-2020-2069.ics |
+| 2070–2119 | 8376 | webcals://muse-noonpage.github.io/chinese-traditional-calendar/calendar-2070-2119.ics |
+| 2120–2169 | 8379 | webcals://muse-noonpage.github.io/chinese-traditional-calendar/calendar-2120-2169.ics |
+| 2170–2219 | 8371 | webcals://muse-noonpage.github.io/chinese-traditional-calendar/calendar-2170-2219.ics |
+| 2220–2270 | 8551 | webcals://muse-noonpage.github.io/chinese-traditional-calendar/calendar-2220-2270.ics |
 
 手动订阅时把 `webcals://` 换成 `https://` 粘贴即可。注意不要用 `webcal://`（少一个 s），iOS 会提示不安全的链接。
 
@@ -74,3 +75,19 @@
 - 传统节日、民俗、节气、七十二候、数九三伏按历法推算至 2270 年；远期日期为天文推算值，实际历法以届时公布为准
 - 公历节日与纪念日按现行日期推算至全范围，部分纪念日设立较晚，历史年份仅供参考
 - 法定放假与调休只含已公布年份（2001–2027），在 1970–2019 与 2020–2069 两段内
+
+## 针灸日历（传统理论推算，供参考学习，不替代就医）
+
+### 针灸·子午流注（每日一条，2027–2036，3653 条）
+
+子午流注纳甲法：每日干支、值日经脉，备注列逐日按时开穴时辰表（徐凤《针灸大全》定穴歌）。
+
+- 点开订阅：`webcals://muse-noonpage.github.io/chinese-traditional-calendar/acupuncture.ics`
+- 手动粘贴：`https://muse-noonpage.github.io/chinese-traditional-calendar/acupuncture.ics`
+
+### 灵龟八法（每时辰一条，2027–2029，13152 条）
+
+灵龟八法按时开穴：每个时辰一条带时间的事件，标题为当时所开八脉交会穴，备注含推算与配穴。北京时间。
+
+- 点开订阅：`webcals://muse-noonpage.github.io/chinese-traditional-calendar/linggui.ics`
+- 手动粘贴：`https://muse-noonpage.github.io/chinese-traditional-calendar/linggui.ics`
